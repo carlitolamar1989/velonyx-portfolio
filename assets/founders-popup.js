@@ -1,6 +1,6 @@
 /* Velonyx Founders' Offer pop-up (2026-08-16)
- * One tasteful modal per visitor: Growth or Elite at half price for six months
- * + AI Video included, first 2 clients. Shows once after a short delay, on a
+ * One tasteful modal per visitor: Growth or Elite at half price for six months,
+ * first 2 clients. Shows once after a short delay, on a
  * deep scroll, or on exit intent; remembered for 7 days when dismissed and 30
  * days when claimed. Never shows on legal/checkout pages, never twice in a
  * session, never if the URL has ?nopop. Force it for review with ?founders.
@@ -72,8 +72,8 @@
       +   '<button type="button" class="vx-fo-x" aria-label="Close">&times;</button>'
       +   '<span class="vx-fo-tag">Founders&rsquo; Offer</span>'
       +   '<div class="vx-fo-seats">Only ' + seatsWord + ' &middot; first clients only</div>'
-      +   '<h2 id="vx-fo-title">Half price for six months, <span>AI Video included.</span></h2>'
-      +   '<p>Be one of our first two clients: Growth or Elite at <strong>50% off for months 1&ndash;6</strong>, with the $200/mo AI Video add-on <strong>free</strong> the whole time. Then the regular rate &mdash; and after 12 payments the system is yours.</p>'
+      +   '<h2 id="vx-fo-title">Half price for <span>six months.</span></h2>'
+      +   '<p>Be one of our first two clients: Growth or Elite at <strong>50% off for months 1&ndash;6</strong>. Then the regular rate &mdash; and after 12 payments the system is yours.</p>'
       +   '<div class="vx-fo-grid">'
       +     '<div class="vx-fo-plan"><b>Growth</b><strong>$114/mo</strong><s>$229</s><em>months 1&ndash;6, then $229 &rarr; $150</em></div>'
       +     '<div class="vx-fo-plan"><b>Elite</b><strong>$249/mo</strong><s>$499</s><em>months 1&ndash;6, then $499 &rarr; $350</em></div>'

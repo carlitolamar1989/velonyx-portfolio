@@ -55,8 +55,8 @@ That maps cleanly onto how these systems are priced, including [ours](/#pricing)
 | Plan | What it covers | Best salon fit |
 |---|---|---|
 | Essentials, $129/mo | Website chat + real calendar booking | Web-first salons testing the waters |
-| Growth, $229/mo | Adds two-way texting, Instagram DM, Messenger, follow-ups | Most salons: a DM-and-text clientele |
-| Elite, $499/mo | Adds AI voice calls, WhatsApp, 1 AI video/mo | Salons where the phone is still the main line in |
+| Growth, $229/mo | Adds two-way texting, Instagram, Facebook, WhatsApp, follow-ups | Most salons: a DM-and-text clientele |
+| Elite, $499/mo | Adds AI voice calls, 1 AI video/mo | Salons where the phone is still the main line in |
 
 For most salons, Growth is the honest fit, because Instagram and texting are where salon clients actually are. Elite earns its price when your phone genuinely rings all day or your clientele skews toward callers.
 

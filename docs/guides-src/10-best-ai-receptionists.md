@@ -48,7 +48,7 @@ If you already run your business on GoHighLevel, adding their AI Employee for $9
 
 ### Best done-for-you, every channel in one system: Velonyx Elite
 
-This is our row, so read it with the same skepticism you would read anyone else's self-review: we make money if you pick it. Velonyx Elite is one AI receptionist that answers phone calls with a real-time voice, plus SMS, website chat, Instagram DMs, Facebook Messenger, and WhatsApp, and it books real appointments on your Google Calendar in the middle of the conversation. It is $499 a month for 12 months with no setup fee, then drops to $350 a month, with lower tiers listed on our [pricing page](/#pricing). If your customers reach you across several channels and you want one system handling all of them, built for you rather than by you, that is the situation we built it for.
+This is our row, so read it with the same skepticism you would read anyone else's self-review: we make money if you pick it. Velonyx Elite is one AI receptionist that answers phone calls with a real-time voice, plus SMS, website chat, Instagram, Facebook, and WhatsApp messages, and it books real appointments on your Google Calendar in the middle of the conversation. It is $499 a month for 12 months with no setup fee, then drops to $350 a month, with lower tiers listed on our [pricing page](/#pricing). If your customers reach you across several channels and you want one system handling all of them, built for you rather than by you, that is the situation we built it for.
 
 ### Best if you want to own the thing you're paying for: Velonyx
 

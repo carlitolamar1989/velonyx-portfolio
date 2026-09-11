@@ -51,7 +51,7 @@ Five things separate a $39 plan from a $500 one.
 
 **Voice.** Real-time phone answering is the expensive part everywhere, because speech processing costs the provider real money per minute. Chat-only tools are cheap for the same reason a website form is cheap.
 
-**Channels.** Each added channel — SMS, Instagram, Messenger, WhatsApp, web chat — either bumps you a tier or shows up as an add-on. Dialzara, for example, prices SMS and chat as extras on top of its voice plans.
+**Channels.** Each added channel — SMS, Instagram, Facebook, WhatsApp, web chat — either bumps you a tier or shows up as an add-on. Dialzara, for example, prices SMS and chat as extras on top of its voice plans.
 
 **Included volume and overages.** Two plans at $99 can cost wildly different amounts at month's end depending on what's included and what the meter charges after. Always find the overage rate before you compare headline prices.
 

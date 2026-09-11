@@ -105,7 +105,7 @@ If you have run the math and per-call pricing does not fit how your months actua
 |---|---|---|
 | Under $50/mo | My AI Front Desk ($20), Dialzara (from $29), Rosie (from $49) | Entry AI answering, billed by minutes; overages ~$0.25/min |
 | $50–150/mo | Goodcall ($79–$249 per agent), My AI Front Desk bundle ($99, 200 voice min) | AI answering; Goodcall includes unlimited minutes |
-| $150–300/mo | **Velonyx Growth ($229/mo flat)** | AI front desk for web chat, two-way SMS, Instagram and Messenger, with booking and follow-ups; a 1,000-conversation allowance that most businesses never approach; after 12 payments you [own the entire system](/ownership.html) |
+| $150–300/mo | **Velonyx Growth ($229/mo flat)** | AI front desk for web chat, two-way SMS, Instagram, Facebook, and WhatsApp, with booking and follow-ups; a 1,000-conversation allowance that most businesses never approach; after 12 payments you [own the entire system](/ownership.html) |
 | Human help | Ruby ($250–$1,725 by minutes), Smith.ai human plans ($300–$2,100) | Real people answering, metered by minute or call |
 
 One-line disclosure: Velonyx is our product, so read that row knowing we are not neutral. Two honest notes go with it. First, Growth does not answer phone calls; AI voice is part of our Elite plan at $499/mo, so if live phone answering is your whole requirement, compare Elite (or Smith.ai's own AI receptionist) instead; full details are on [the pricing section](/#pricing). Second, Smith.ai's human service does something no AI does: put a person on the line. If that is what you want, they are one of the best-known providers of it.
@@ -130,7 +130,7 @@ No. Their pricing page states there is no charge for spam, and spam calls do not
 
 ### Does Smith.ai handle texting and social media DMs?
 
-The receptionist plans are built around phone calls. Texting shows up in their published pricing as per-call add-ons: SMS notifications at $0.50 per call and text-and-email follow-up at $0.50 per call, which alert you and follow up after a call rather than running ongoing two-way conversations. If customers reaching you by text, Instagram, or Messenger is a core need rather than a nice-to-have, confirm current capabilities with their team, or look at platforms designed around messaging channels.
+The receptionist plans are built around phone calls. Texting shows up in their published pricing as per-call add-ons: SMS notifications at $0.50 per call and text-and-email follow-up at $0.50 per call, which alert you and follow up after a call rather than running ongoing two-way conversations. If customers reaching you by text, Instagram, or Facebook is a core need rather than a nice-to-have, confirm current capabilities with their team, or look at platforms designed around messaging channels.
 
 ### Per-call or flat monthly: which is cheaper at my volume?
 

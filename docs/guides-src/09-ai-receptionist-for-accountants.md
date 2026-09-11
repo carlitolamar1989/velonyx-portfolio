@@ -89,7 +89,7 @@ The market breaks into fairly clean bands. As of August 2026, per vendor pricing
 
 For a full teardown of who charges what and where the overage traps hide, see our [AI receptionist cost guide](/guides/ai-receptionist-cost/).
 
-Where Velonyx fits: Essentials at $129/mo (website chat plus real calendar booking) suits a small solo practice whose clients mostly find them online. Growth at $229/mo is the typical firm choice, adding two-way texting, Instagram and Messenger, and the automatic follow-ups that power off-season reactivation. Elite at $499/mo adds AI voice calls for firms where the phone is the main event in season. Those are first-12-months rates with no setup fee; after month twelve they drop to $70, $150, and $350.
+Where Velonyx fits: Essentials at $129/mo (website chat plus real calendar booking) suits a small solo practice whose clients mostly find them online. Growth at $229/mo is the typical firm choice, adding two-way texting, Instagram, Facebook, and WhatsApp, and the automatic follow-ups that power off-season reactivation. Elite at $499/mo adds AI voice calls for firms where the phone is the main event in season. Those are first-12-months rates with no setup fee; after month twelve they drop to $70, $150, and $350.
 
 One thing nobody else in that table offers: after 12 monthly payments, you own the entire system — code, database, phone number, everything — instead of renting it forever. Details on [how ownership works](/ownership.html), the full [pricing breakdown](/#pricing), and the accounting specifics on our [industry page](/industries/accounting/).
 

@@ -12,13 +12,15 @@ No big upfront fee. One monthly price for 12 months (the build is spread into it
 | **Monthly, months 1–12** | **$129/mo** | **$229/mo** | **$499/mo** |
 | — build portion | $59 | $79 | $149 |
 | — service portion | $70 | $150 | $350 |
-| **Month 13 onward** (or own it and leave) | **$70/mo** | **$150/mo** | **$350/mo** (was $400; lowered 2026-08-16 — Elite's drop was only −20% vs −46%/−34%; now −30%. Sales line: "Growth $150 + AI Video $200 = $350, voice + WhatsApp included") |
+| **Month 13 onward** — the Care plan (or own it and leave) | **$70/mo** | **$150/mo** | **$350/mo** (was $400; lowered 2026-08-16 — Elite's drop was only −20% vs −46%/−34%; now −30%. Sales line: "Growth $150 + AI Video $200 = $350, voice included") |
 | **Pay year 1 in full — 2 months free** | **$1,400** (save $148) | **$2,400** (save $348) | **$5,200** (save $788) |
 | Cancel early (months 1–12) | remaining build months × $59 | × $79 | × $149 |
-| What's in it | Branded website · AI web chat · booking on your calendar + SMS confirmations · owner portal + monthly report · 300 AI conversations/mo | + two-way SMS AI · Instagram + Messenger DMs · automatic follow-ups · owner alerts · 1,000 conversations + 1,000 texts/mo | + AI voice agent that answers calls · WhatsApp · 1 AI video/mo · +500 voice minutes/mo |
+| What's in it | Branded website · AI web chat · booking on your calendar + SMS confirmations · owner portal + monthly report · same-day support · 300 AI conversations/mo | + two-way SMS AI · Instagram, Facebook, and WhatsApp messages · automatic follow-ups · owner alerts · 1,000 conversations + 1,000 texts/mo | + AI voice agent that answers calls · 1 AI video/mo · +500 voice minutes/mo |
 | After year 1 | you own it | you own it | you own it |
 
 - **Price lock:** the monthly rate never rises during the first 12 months.
+- **Care plan (named 2026-09-11):** the month-13+ service price. Covers hosting, security updates, the AI usage in the plan, same-day support, and improvements. Same-day support is included in every plan from day one.
+- **Channel wording (standing rule, 2026-09-11):** customer-facing copy says "Instagram, Facebook, WhatsApp, and text messages" — never "Messenger". WhatsApp is a Growth feature (moved from Elite 2026-09-11).
 - **Annual after year 1** (optional): 10 months' price for 12 ($700 / $1,500 / $3,500).
 - **AI Video add-on:** $200/mo, standalone or on any plan (unchanged).
 - **Single channel / custom (e.g., WhatsApp only, Facebook only, voice only):** contact Carlos for a quote. Internal floor so the packages stay the better deal: single messaging channel from **$199/mo**, voice-only from **$349/mo**, 12-month term, no ownership transfer on standalone channels. Say on the site: "Most businesses find a full plan is the better deal."
@@ -33,11 +35,11 @@ No big upfront fee. One monthly price for 12 months (the build is spread into it
 
 ## 3. Founders' offer — first two clients only
 
-**Growth or Elite at half price for six months, AI Video included.**
-- Growth: months 1–6 **$114/mo** (instead of $229) · Elite: months 1–6 **$249/mo** (instead of $499) — **+ AI Video add-on free** ($200/mo value) for those 6 months
+**Growth or Elite at half price for six months.** (AI Video perk removed 2026-09-11 — video is Elite-only or the $200/mo add-on.)
+- Growth: months 1–6 **$114/mo** (instead of $229) · Elite: months 1–6 **$249/mo** (instead of $499)
 - Months 7–12: regular rate ($229 / $499); video optional at $200
 - Month 13+: $150 / $350 — or take ownership
-- Value: Growth **$1,890 off**, Elite **$2,700 off** year 1. Standard 12-month term (build portion $79 / $149 if they leave early).
+- Value: Growth **$690 off**, Elite **$1,500 off** year 1. Standard 12-month term (build portion $79 / $149 if they leave early).
 - In return: a case study + testimonial + logo/portfolio permission, and 30-minute feedback call at month 3.
 - Only 2 seats; goes away when both are signed. Handled personally by Carlos (no code on the site — "Ask about the Founders' offer").
 - If a founder wants to pay in full: Carlos quotes (suggest $3,900).

@@ -424,3 +424,10 @@ Scope: Velonyx Assistant chatbot widget shipped live on `velonyxsystems.com` in 
 - PWA implementation pending: Carlos opens `/Users/apple/Cursor-Claude-trades-template/` and follows the recipe doc
 - $700 Stripe Payment Link still pending from prior turn
 
+
+## 2026-09-11 — Align site copy with the Founders' Offer video
+
+- **WhatsApp moved from Elite into Growth.** Growth now reads "Instagram, Facebook, and WhatsApp messages answered by the AI"; Elite keeps voice, phone booking, 1 AI video/mo, 500 voice minutes. Mirrored in JSON-LD, `checkout.html`, `llms.txt`, `docs/PRICING-2026-08.md`, the guides, and `velonyx-template/core/pricing.ts` (Growth `whatsapp: true`).
+- **"Facebook", never "Messenger"** in customer-facing copy (index, checkout, terms, msa, privacy, guides). Standing rule: channels are listed as "Instagram, Facebook, WhatsApp, and text messages". SOW/DPA technical tables untouched.
+- **Founders' Offer: free AI Video perk removed** (video is Elite-only or the $200/mo add-on). Homepage block, `assets/founders-popup.js` (`?v=20260911`), `marketing-config.js`, checkout, SOW, pricing doc, `core/pricing.ts` (`aiVideoIncluded: false`).
+- **Care plan + same-day support defined.** Value strip: "Same-Day Response Time — Included in every plan". Essentials gains "Same-day support — message us, we respond the same day" (Growth/Elite inherit). Each tier: "then $70/$150/$350/mo Care plan". `ownership.html` names the Care plan in both after-year-one explanations; terms/msa tag the Service Portion as the Care plan.
