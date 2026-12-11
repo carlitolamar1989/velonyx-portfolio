@@ -4,10 +4,13 @@
 - **HOLD 1 is settled.** Carlos said to go ahead, so the no-change option (Option A below) stands: every Elite
   number stays as it was, and only the price after 12 payments changed ($350 to $225). Nothing else a
   customer is charged was touched.
-- **HOLD 2 is still open.** No new legal wording has been applied. The before-and-after text below is for
-  Carlos's reviewer.
-- **One open question:** does the $225 Care plan for Elite include the monthly AI video and the 500 phone
-  minutes? The site does not promise it either way yet.
+- **HOLD 2 is released.** Carlos said nothing is to be held back except Stripe, so the legal wording below
+  went live the same day on the MSA, Terms, Refund Policy and SOW template, with two small additions: the
+  card-details sentence ("card details are entered only on the provider's own secure page or device, and the
+  AI does not ask for, receive, or store card numbers") and SOW rows for languages (English / English and
+  Spanish). It has not been reviewed by a lawyer yet; a reviewer can still change it.
+- **Care plan answered.** Carlos: the $225 a month for Elite still includes the monthly AI-made video and the
+  500 phone minutes. The site, the AI and the SOW now say so.
 
 ---
 

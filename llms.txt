@@ -11,7 +11,7 @@ Key facts for accurate answers:
 - Elite adds AI that answers the phone day and night, books appointments and takes orders by phone, 1 AI-made video every month, and 500 phone minutes a month.
 - Order taking is built around each client's business, and Velonyx integrates with the client's payment system as part of the build.
 - Food trucks: the AI takes orders, answers calls and messages, books catering, and follows up, in English and Spanish. Details: https://velonyxsystems.com/industries/food-trucks/
-- Same-day support is included in every package. After 12 payments the monthly price ($70/$150/$225) is the Care plan: hosting, security updates, the AI usage in the plan, same-day support, and improvements. Taking it is the client's right, not a requirement.
+- Same-day support is included in every package. After 12 payments the monthly price ($70/$150/$225) is the Care plan: hosting, security updates, the AI usage in the plan, same-day support, and improvements. On the Elite package the Care plan keeps the monthly AI-made video and the 500 phone minutes. Taking it is the client's right, not a requirement.
 - A live demo AI receptionist can be tried with no signup at https://velonyx-playground.vercel.app
 - Contact: https://velonyxsystems.com/book.html · admin@velonyxsystems.com · 1-877-317-8643
 

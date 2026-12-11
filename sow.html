@@ -87,7 +87,7 @@
       <h1 class="page-title">Statement of <span>Work</span></h1>
       <p class="page-subtitle">The template Statement of Work completed for each Velonyx AI Front Desk build.</p>
     </div>
-    <p class="effective-date">Last updated: August 16, 2026</p>
+    <p class="effective-date">Last updated: December 11, 2026</p>
     <p class="vx-status">Velonyx Systems LLC · San Diego County, California · <a href="mailto:admin@velonyxsystems.com" style="color:var(--gold);text-decoration:none;">admin@velonyxsystems.com</a> · (877) 317-8643</p>
     <div class="content">
 <p>This SOW is issued under the Master Services Agreement dated [DATE] between Velonyx Systems LLC (&quot;Velonyx&quot;) and [CLIENT LEGAL NAME] (&quot;Client&quot;) and incorporates its terms, including the Data Processing Agreement (Exhibit A) and Refund Policy (Exhibit B). Capitalized terms are defined in the MSA.</p>
@@ -194,9 +194,16 @@
 <li>Portable web app (installs on the owner&#39;s phone); unified inbox across enabled channels; take over the conversation, then pass it back to AI; push notifications on new lead / booking; monthly plain-English report; campaign screen; subscription management (including <strong>online cancel</strong>).</li>
 <li>Owner allowlist: [owner emails].</li>
 </ul>
+<h3 id="25a-order-taking-and-languages-if-in-scope">2.5A Order taking and languages (if in scope)</h3>
+<ul>
+<li>Order taking: [in scope / not in scope]. Where customers order: [website / messages / phone (Elite)]. Menu or catalog source: [____].</li>
+<li>Payment hookup: Velonyx connects the ordering flow to the payment provider Client already uses: [provider name]. Customers pay on that provider&#39;s own secure page; Client is the merchant of record (MSA §2.5).</li>
+<li>Kitchen screen: [yes / no]. It shows paid orders only.</li>
+<li>Languages: [English / English and Spanish] on chat and messages; phone line (Elite): [English / English and Spanish].</li>
+</ul>
 <h3 id="26-not-included-unless-added-by-change-request">2.6 Not included (unless added by change request)</h3>
 <ul>
-<li>Additional pages beyond 2.1; copywriting beyond editing what Client supplies; logo design; paid ads; SEO content programs; custom integrations (CRM, POS, EHR); phone-system replacement beyond the AI line; multilingual voice ; anything in MSA §13 (sensitive data).</li>
+<li>Additional pages beyond 2.1; copywriting beyond editing what Client supplies; logo design; paid ads; SEO content programs; custom integrations (CRM, EHR, or point-of-sale work beyond the payment hookup in 2.5A); phone-system replacement beyond the AI line; voice in languages other than English and Spanish; anything in MSA §13 (sensitive data).</li>
 </ul>
 <h2 id="3-client-inputs-needed-before-the-build-clock-starts">3. Client inputs (needed before the build clock starts)</h2>
 <table>
@@ -264,8 +271,8 @@
 <td>First charge at Go-Live; then monthly on the same calendar day</td>
 </tr>
 <tr>
-<td>Monthly price (month 13 onward)</td>
-<td>USD [70 / 150 / 225] / month, month to month (or 10 months&#39; price for a prepaid year)</td>
+<td>Care plan — monthly price (month 13 onward)</td>
+<td>USD [70 / 150 / 225] / month, month to month (or 10 months&#39; price for a prepaid year). The Care plan keeps the plan running as built, with the plan&#39;s included usage and features (Elite: the monthly AI-made video and 500 phone minutes).</td>
 <td>—</td>
 </tr>
 <tr>
@@ -328,6 +335,8 @@
 <li>On each in-scope channel: a test message gets an AI reply that identifies itself as an AI; the AI answers 3 sample questions correctly from the knowledge base; the AI books a real test slot that appears on Client&#39;s Google Calendar; a confirmation SMS is received (if SMS in scope).</li>
 <li>Voice (if in scope): a test call is answered, the greeting discloses AI + transcription, and the transcript appears in the portal.</li>
 <li>Portable web app: Client logs in on their phone, sees the test conversation, takes over the conversation and passes it back to AI, receives a push notification.</li>
+<li>Order taking (if in scope): a test order is placed, paid through Client&#39;s payment provider in test mode, and appears on the kitchen screen only after payment.</li>
+<li>Spanish (if in scope): a test conversation in Spanish gets replies in Spanish on each in-scope channel.</li>
 <li>STOP test: replying STOP suppresses further texts.</li>
 <li>Smoke test script passes on all subsystems.</li>
 </ol>
