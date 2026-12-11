@@ -1,6 +1,13 @@
-# HOLD items — waiting on Carlos (2026-12-11)
+# HOLD items (2026-12-11)
 
-Nothing on this page has been changed. These are the two things the job brief said to stop on.
+**Update, later on 2026-12-11:**
+- **HOLD 1 is settled.** Carlos said to go ahead, so the no-change option (Option A below) stands: every Elite
+  number stays as it was, and only the price after 12 payments changed ($350 to $225). Nothing else a
+  customer is charged was touched.
+- **HOLD 2 is still open.** No new legal wording has been applied. The before-and-after text below is for
+  Carlos's reviewer.
+- **One open question:** does the $225 Care plan for Elite include the monthly AI video and the 500 phone
+  minutes? The site does not promise it either way yet.
 
 ---
 

@@ -3,9 +3,10 @@
 > **2026-12-11 — flyer match.** The two printed flyers are the source of truth. Changes in this file:
 > **Elite after 12 payments is $225/mo** (was $350); the **Founders' Offer is "for our first clients"**
 > with **no seat count anywhere**; **order taking** added (Growth: online order taking · Elite: orders by
-> phone); prepaid year after year 1 for Elite is $2,250. **Still open (waiting on Carlos):** whether the
-> Elite build portion ($149), pay-in-full ($5,200), 3 × $1,734 and early-payoff numbers change — they are
-> unchanged until he decides. Stripe: Carlos creates the new $225 Elite service price + link by hand (§6).
+> phone); prepaid year after year 1 for Elite is $2,250. **Decided 2026-12-11 (Carlos said go ahead;
+> the no-change option stands):** the Elite build portion ($149), pay-in-full ($5,200), 3 × $1,734 and
+> early payoff (months left × $149) stay exactly as they were. In year one $499 = $149 build + $350 service;
+> after 12 payments the Care plan is $225. Stripe: Carlos creates the new $225 Elite service price + link by hand (§6).
 
 **Status:** APPROVED by Carlos 2026-08-16 and LIVE on velonyxsystems.com (homepage #pricing, checkout, financing, JSON-LD), in `core/pricing.ts`, and in the SOW template. Changes from v3 proposal: Founders' Offer applies to **Growth and Elite**; Growth badged "Most popular"; annual 10-for-12 offered after year 1; **No third-party BNPL** — Affirm/Afterpay/Klarna exclude B2B and Stripe has no US B2B pay-later method as of Aug 2026 (Capchase Pay was withdrawn); financing is built in via Stripe: monthly plan, or annual price paid at once or in 3 monthly payments at 0% (Stripe subscription-schedule installments).
 
@@ -18,7 +19,7 @@ No big upfront fee. One monthly price for 12 months (the build is spread into it
 |---|---|---|---|
 | **Monthly, months 1–12** | **$129/mo** | **$229/mo** | **$499/mo** |
 | — build portion | $59 | $79 | $149 |
-| — service portion (year 1 split; for Elite this no longer equals the after-12 price — build split is an open decision, see note at top) | $70 | $150 | $350 |
+| — service portion (year 1 split; for Elite this is the year-one split only; the Care plan after 12 payments is $225, see note at top) | $70 | $150 | $350 |
 | **After 12 payments** — the Care plan (or own it and leave) | **$70/mo** | **$150/mo** | **$225/mo** (flyer price, set 2026-12-11; was $350 from 2026-08-16 and $400 before that) |
 | **Pay year 1 in full — 2 months free** | **$1,400** (save $148) | **$2,400** (save $348) | **$5,200** (save $788) |
 | Cancel early (months 1–12) | remaining build months × $59 | × $79 | × $149 |
