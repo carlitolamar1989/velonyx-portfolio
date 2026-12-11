@@ -48,6 +48,11 @@ velonyxsystems.com and **1-877-317-8643**. The site, the AI and the billing must
 - **Prices:** Essentials $129 · Growth $229 · Elite $499 a month for 12 payments. No setup fee. After 12
   payments it's yours, or **$70 / $150 / $225** a month and we keep running it. (Elite was $350 before
   2026-12-11 — if you see $350 anywhere, it's stale.)
+- **Elite year-one numbers did not change (decided 2026-12-11):** build part $149 a month, pay in full
+  $5,200, 3 × $1,734, early payoff = months left × $149. In year one $499 = $149 build + $350 service; the
+  Care plan after 12 payments is $225. The "350" inside the SOW's year-one split is correct, not stale.
+  New legal wording (the "price after 12 payments" sentence, online ordering) is still waiting on Carlos's
+  reviewer: `docs/flyer-match-2026-12-11/HOLD-ITEMS.md`.
 - **Founders' Offer:** "for our first clients. Half off your first 6 months." Growth $114, Elite $249 for
   months 1–6. In return: a case study and a testimonial. **Never show a seat/spot count anywhere.**
   Essentials is not part of it. AI video stays Elite-only (or the $200/mo add-on).
