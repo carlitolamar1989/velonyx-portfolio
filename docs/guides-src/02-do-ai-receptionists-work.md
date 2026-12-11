@@ -63,7 +63,7 @@ Almost every AI receptionist horror story we've seen traces back to one of five 
 
 The knowledge base is the big one. An AI receptionist is only as good as what it was taught, and the teaching has to come from the person who actually answers these questions today. When we onboard a business, the most valuable hour is the one spent asking the owner "what do people actually call about?" and writing those answers down verbatim.
 
-The takeover path matters almost as much. Velonyx builds a Take-Over button into the owner's phone portal for exactly this reason: the AI handles the routine, and a human can step into any conversation the moment it stops being routine.
+The takeover path matters almost as much. Velonyx builds this into the owner's portable web app for exactly this reason: the AI handles the routine, and you can take over the conversation the moment it stops being routine, then pass it back to AI.
 
 ## Will customers hate it?
 

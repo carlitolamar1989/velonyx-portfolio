@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://velonyxsystems.com/</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://velonyxsystems.com/financing.html</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -26,31 +26,31 @@
   </url>
   <url>
     <loc>https://velonyxsystems.com/terms.html</loc>
-    <lastmod>2026-08-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://velonyxsystems.com/msa.html</loc>
-    <lastmod>2026-08-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://velonyxsystems.com/sow.html</loc>
-    <lastmod>2026-08-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://velonyxsystems.com/dpa.html</loc>
-    <lastmod>2026-08-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://velonyxsystems.com/ownership.html</loc>
-    <lastmod>2026-08-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -80,7 +80,7 @@
   </url>
   <url>
     <loc>https://velonyxsystems.com/industries/</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -170,7 +170,13 @@
   </url>
   <url>
     <loc>https://velonyxsystems.com/industries/restaurants/</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://velonyxsystems.com/industries/food-trucks/</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

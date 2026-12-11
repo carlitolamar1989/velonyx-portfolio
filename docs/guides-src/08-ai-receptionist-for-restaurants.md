@@ -52,7 +52,7 @@ So what's left for the AI to do in a reservation-system restaurant? Everything a
 | Counter service, food trucks, small BYOB spots | The calendar booking is the whole fit: the AI books tastings, pickups, and reservations directly |
 | Event-driven rooms (private dining, catering-first) | Intake plus a call-back or site visit booked straight onto your calendar |
 
-For reservation-light spots, the math is simpler. A food truck taking catering inquiries, a counter-service spot booking large-group pickups, a 30-seat BYOB that just needs a name and a time: for these, booking onto a calendar mid-call is exactly the job.
+For reservation-light spots, the math is simpler. A [food truck](/industries/food-trucks/) taking catering inquiries, a counter-service spot booking large-group pickups, a 30-seat BYOB that just needs a name and a time: for these, booking onto a calendar mid-call is exactly the job.
 
 And to say it plainly: if all you want is after-hours question answering and a texted reservation link, you may only need part of what a full AI front desk does. A cheaper tier, or a leaner product, might serve you fine. An honest vendor should tell you that on the first call.
 
@@ -68,7 +68,7 @@ Texting rounds it out: confirmations for booked call-backs, your reservation lin
 
 As of August 2026, per vendor pricing pages, the market falls into rough bands: chat-only tools run about $39 to $99 per month, chat plus texting and social DMs runs $99 to $299, and done-for-you services that include AI voice calls run about $297 to $997 per month. Per-minute voice plans (Rosie at $49 to $299, Dialzara at $29 to $349) look cheap until a busy Friday burns through the minutes, so check overage rates, which run around $0.25 per minute on several of them.
 
-Velonyx is our product, so weigh this paragraph accordingly. For restaurants where the phone is the point, the honest fit is Elite at $499 per month, which includes AI voice calls along with texting, web chat, Instagram, Facebook, and WhatsApp, with no setup fee. After 12 monthly payments the price drops to $350 and you own the entire system, code, phone number, and all, which no competitor we've found offers ([details here](/ownership.html)). If you're a DM-and-text-first spot that doesn't need voice, Growth at $229 covers it. Full tier breakdown is at [our pricing section](/#pricing), and we've written a broader [cost guide](/guides/ai-receptionist-cost/) that compares vendors in more depth.
+Velonyx is our product, so weigh this paragraph accordingly. For restaurants where the phone is the point, the honest fit is Elite at $499 per month, which includes AI voice calls along with texting, web chat, Instagram, Facebook, and WhatsApp, with no setup fee. After 12 monthly payments the price drops to $225 and you own the entire system, code, phone number, and all, which no competitor we've found offers ([details here](/ownership.html)). If you're a DM-and-text-first spot that doesn't need voice, Growth at $229 covers it. Full tier breakdown is at [our pricing section](/#pricing), and we've written a broader [cost guide](/guides/ai-receptionist-cost/) that compares vendors in more depth.
 
 ## How to check the fit before you spend anything
 
@@ -100,6 +100,6 @@ Yes. The AI can hold conversations in multiple languages, including Spanish, and
 
 ### What does an AI receptionist cost for a restaurant?
 
-As of August 2026, per vendor pricing pages, voice-inclusive done-for-you services run about $297 to $997 per month, while text-and-chat tools run $99 to $299. Velonyx Elite, which includes AI voice answering, is $499 per month with no setup fee, dropping to $350 after 12 payments, at which point you own the system outright.
+As of August 2026, per vendor pricing pages, voice-inclusive done-for-you services run about $297 to $997 per month, while text-and-chat tools run $99 to $299. Velonyx Elite, which includes AI voice answering, is $499 per month with no setup fee, dropping to $225 after 12 payments, at which point you own the system outright.
 
 The honest budget question isn't the monthly number alone; it's whether the plan's channels match where your customers actually reach you. A restaurant whose phone rarely rings doesn't need a voice tier, and a restaurant whose phone rings off the hook during service shouldn't economize on the one channel that's the problem.

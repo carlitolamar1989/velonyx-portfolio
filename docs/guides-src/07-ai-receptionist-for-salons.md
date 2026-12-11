@@ -78,7 +78,7 @@ The AI isn't in that relationship and isn't trying to be. Nobody's regular is be
 
 What the AI catches is everything that happens outside the relationship: the new client who calls at 7:45pm after seeing your work on Instagram, the regular who remembers at midnight that she needs to move Friday's appointment, the DM that arrives while you're three hours into a color correction. Those conversations were never going to be warm chats with you, because you were never available for them. Now they end in a booked appointment instead of silence.
 
-Two honesty points. The AI always identifies itself as an AI, so nobody is tricked into thinking they're texting a person. And if a conversation needs you, a Take-Over button in the phone portal lets you step in and type as yourself.
+Two honesty points. The AI always identifies itself as an AI, so nobody is tricked into thinking they're texting a person. And if a conversation needs you, your portable web app lets you take over the conversation and type as yourself, then pass it back to AI.
 
 ## What it costs for a salon
 
@@ -94,7 +94,7 @@ For a salon, the middle band is usually the right neighborhood, because DMs and 
 
 Velonyx sits at $229/mo (Growth) for the chat, texting, Instagram, and follow-ups package most salons need, or $499/mo (Elite) if AI-answered phone calls matter most. Those rates run for the first 12 months with no setup fee, the build cost financed in at 0%.
 
-After the twelfth payment, two things happen: the price drops to $150 or $350 per month, and you own the system. Code, database, phone number, all of it, [transferred to your accounts](/ownership.html). Every competitor in the table above rents you access forever; nobody else hands you the keys. If you want the full market math, the [cost guide](/guides/ai-receptionist-cost/) breaks down every vendor line by line.
+After the twelfth payment, two things happen: the price drops to $150 or $225 per month, and you own the system. Code, database, phone number, all of it, [transferred to your accounts](/ownership.html). Every competitor in the table above rents you access forever; nobody else hands you the keys. If you want the full market math, the [cost guide](/guides/ai-receptionist-cost/) breaks down every vendor line by line.
 
 The fastest way to judge any of this is to try one. The [Velonyx Playground](https://velonyx-playground.vercel.app) is a live AI receptionist you can call, text, or chat with right now, no signup.
 
@@ -124,7 +124,7 @@ An AI can't judge hair, and it shouldn't pretend to. What it can do, depending o
 
 ### Will my older clients hate it?
 
-Some will prefer a human, and that's fine, because your regulars can still reach you the way they always have. The AI identifies itself as an AI on every call and text, speaks naturally, and gets the practical thing done: the appointment moved, the question answered. Most people care more about being helped at 8pm than about who helped them. And the Take-Over button means you can jump into any conversation personally.
+Some will prefer a human, and that's fine, because your regulars can still reach you the way they always have. The AI identifies itself as an AI on every call and text, speaks naturally, and gets the practical thing done: the appointment moved, the question answered. Most people care more about being helped at 8pm than about who helped them. And you can take over the conversation personally at any time, then pass it back to AI.
 
 ### How fast is setup?
 

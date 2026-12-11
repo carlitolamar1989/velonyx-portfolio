@@ -41,7 +41,7 @@ All figures are as of August 2026, per each vendor's pricing page. The Velonyx r
 | GoHighLevel | Platform + AI add-on | $97–$497 platform + $97/mo AI Employee | Usage billed extra; you rent a sub-account |
 | Ruby | Human receptionists | $250/50 min to $1,725/500 min | Roughly $3.45–5 per minute |
 | Podium | Platform + AI add-on | ~$399–599/mo + $99–399/mo AI Employee | Annual contracts; real spend often $500–800/mo |
-| Velonyx (us) | Voice, SMS, chat, DMs, booking | $129/$229/$499/mo for 12 months, then $70/$150/$350 | You own the system after month 12 |
+| Velonyx (us) | Voice, SMS, chat, DMs, booking | $129/$229/$499/mo for 12 months, then $70/$150/$225 | You own the system after month 12 |
 
 Full plan details for ours are on the [pricing section](/#pricing) if you want to compare line by line.
 
@@ -92,7 +92,7 @@ Say your salon is open 25 days a month. That's roughly 500 calls and 1,000 texts
 
 **Human, per-minute:** at Ruby's roughly $3.45–5 per minute, 1,250 minutes prices into the thousands per month.
 
-**Flat monthly:** our Elite plan covers voice, SMS, chat, and DMs at $499 a month for the first year, then $350. That's us, so verify it against the alternatives yourself — the point is that at real volume, flat pricing is usually where the math settles.
+**Flat monthly:** our Elite plan covers voice, SMS, chat, and DMs at $499 a month for the first year, then $225. That's us, so verify it against the alternatives yourself — the point is that at real volume, flat pricing is usually where the math settles.
 
 If the same salon only wanted texting and web chat, the picture changes completely: the $99–$299 band, including our $229 Growth plan, handles it, because voice is the expensive part everywhere.
 
@@ -130,4 +130,4 @@ Honestly, maybe not. If you get three or four calls a day and you're usually fre
 
 ### What happens to the price after year one?
 
-With most providers, nothing good: you keep paying the same rent, annual contracts renew, and some platforms raise rates or move features into add-ons. Our plans work in the opposite direction — after 12 months the price drops from $129/$229/$499 to $70/$150/$350, and the system becomes yours, so you can also stop paying us entirely and run it yourself. Whoever you choose, get the year-two price in writing before you sign.
+With most providers, nothing good: you keep paying the same rent, annual contracts renew, and some platforms raise rates or move features into add-ons. Our plans work in the opposite direction — after 12 months the price drops from $129/$229/$499 to $70/$150/$225, and the system becomes yours, so you can also stop paying us entirely and run it yourself. Whoever you choose, get the year-two price in writing before you sign.

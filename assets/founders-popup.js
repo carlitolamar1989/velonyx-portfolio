@@ -1,17 +1,18 @@
-/* Velonyx Founders' Offer pop-up (2026-08-16)
+/* Velonyx Founders' Offer pop-up (2026-08-16; wording updated 2026-12-11)
  * One tasteful modal per visitor: Growth or Elite at half price for six months,
- * first 2 clients. Shows once after a short delay, on a
+ * for our first clients. NEVER show a count of spots anywhere (flyer wording,
+ * 2026-12-11). Shows once after a short delay, on a
  * deep scroll, or on exit intent; remembered for 7 days when dismissed and 30
  * days when claimed. Never shows on legal/checkout pages, never twice in a
  * session, never if the URL has ?nopop. Force it for review with ?founders.
  *
  * Config (optional, in marketing-config.js):
- *   window.VELONYX_FOUNDERS = { enabled: true, seats: 2, delayMs: 7000 };
- * Turn it off when both seats are gone: set enabled:false (or seats:0).
+ *   window.VELONYX_FOUNDERS = { enabled: true, delayMs: 7000 };
+ * Turn it off when the offer ends: set enabled:false.
  */
 (function () {
-  var cfg = Object.assign({ enabled: true, seats: 2, delayMs: 2000 }, window.VELONYX_FOUNDERS || {});
-  if (!cfg.enabled || cfg.seats <= 0) return;
+  var cfg = Object.assign({ enabled: true, delayMs: 2000 }, window.VELONYX_FOUNDERS || {});
+  if (!cfg.enabled) return;
   if (/nopop/.test(location.search)) return;
   if (/\/(terms|msa|sow|dpa|refund-policy|privacy|sms-terms|sms-opt-in|checkout|activate|book|ownership)\.html/.test(location.pathname)) return;
   var KEY = 'velonyx_founders_popup';
@@ -48,7 +49,7 @@
     + '#vx-fo .vx-fo-alt{flex:1 1 140px;text-align:center;font-family:"Space Grotesk",sans-serif;font-size:.8rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:14px 16px;border-radius:12px;background:transparent;color:rgba(255,255,255,0.8);border:1px solid rgba(255,255,255,0.22);text-decoration:none;cursor:pointer;min-height:48px;}'
     + '#vx-fo .vx-fo-alt:hover{border-color:#D4AF37;color:#F0D060;}'
     + '#vx-fo .vx-fo-fine{font-size:.72rem;color:rgba(255,255,255,0.42);margin:14px 0 0;line-height:1.5;}'
-    + '#vx-fo .vx-fo-seats{font-family:"Space Grotesk",sans-serif;font-size:.74rem;letter-spacing:1.4px;text-transform:uppercase;color:#F0D060;margin-bottom:8px;}'
+    + '#vx-fo .vx-fo-who{font-family:"Space Grotesk",sans-serif;font-size:.74rem;letter-spacing:1.4px;text-transform:uppercase;color:#F0D060;margin-bottom:8px;}'
     + '@media(max-width:480px){#vx-fo .vx-fo-card{padding:28px 20px 22px;}#vx-fo h2{font-size:1.3rem;}#vx-fo .vx-fo-grid{grid-template-columns:1fr;}}'
     + '@media(prefers-reduced-motion:reduce){#vx-fo,#vx-fo .vx-fo-card{transition:none;}}';
 
@@ -61,7 +62,6 @@
     shown = true;
     try { sessionStorage.setItem(KEY + '_shown', '1'); } catch (e) {}
     var style = document.createElement('style'); style.textContent = css; document.head.appendChild(style);
-    var seatsWord = cfg.seats === 1 ? '1 seat left' : cfg.seats + ' seats';
     var wrap = document.createElement('div');
     wrap.id = 'vx-fo';
     wrap.setAttribute('role', 'dialog');
@@ -71,18 +71,18 @@
       + '<div class="vx-fo-card">'
       +   '<button type="button" class="vx-fo-x" aria-label="Close">&times;</button>'
       +   '<span class="vx-fo-tag">Founders&rsquo; Offer</span>'
-      +   '<div class="vx-fo-seats">Only ' + seatsWord + ' &middot; first clients only</div>'
-      +   '<h2 id="vx-fo-title">Half price for <span>six months.</span></h2>'
-      +   '<p>Be one of our first two clients: Growth or Elite at <strong>50% off for months 1&ndash;6</strong>. Then the regular rate &mdash; and after 12 payments the system is yours.</p>'
+      +   '<div class="vx-fo-who">For our first clients</div>'
+      +   '<h2 id="vx-fo-title">Half off your <span>first 6 months.</span></h2>'
+      +   '<p>Founders&rsquo; Offer, for our first clients: Growth or Elite at <strong>half off for months 1 to 6</strong>. Then the regular price &mdash; and after 12 payments, you own it.</p>'
       +   '<div class="vx-fo-grid">'
-      +     '<div class="vx-fo-plan"><b>Growth</b><strong>$114/mo</strong><s>$229</s><em>months 1&ndash;6, then $229 &rarr; $150</em></div>'
-      +     '<div class="vx-fo-plan"><b>Elite</b><strong>$249/mo</strong><s>$499</s><em>months 1&ndash;6, then $499 &rarr; $350</em></div>'
+      +     '<div class="vx-fo-plan"><b>Growth</b><strong>$114/mo</strong><s>$229</s><em>months 1 to 6, then $229</em></div>'
+      +     '<div class="vx-fo-plan"><b>Elite</b><strong>$249/mo</strong><s>$499</s><em>months 1 to 6, then $499</em></div>'
       +   '</div>'
       +   '<div class="vx-fo-actions">'
-      +     '<a href="#" class="vx-fo-cta" data-vx-form-open data-vx-form-context="Founders offer popup" data-vx-form-greeting="I want to claim a Founders&rsquo; seat.">Claim a Seat</a>'
-      +     '<a href="/#pricing" class="vx-fo-alt">See the plans</a>'
+      +     '<a href="#" class="vx-fo-cta" data-vx-form-open data-vx-form-context="Founders offer popup" data-vx-form-greeting="I want to claim the Founders&rsquo; Offer.">Claim the Offer</a>'
+      +     '<a href="/#pricing" class="vx-fo-alt">See the packages</a>'
       +   '</div>'
-      +   '<p class="vx-fo-fine">In return we ask for a case study and a testimonial. Standard 12-month plan; cancel any time online. Two seats total &mdash; when they&rsquo;re gone, this offer ends.</p>'
+      +   '<p class="vx-fo-fine">In return, we ask for a case study and a testimonial. Standard 12-month plan; cancel any time online. Essentials is not part of this offer.</p>'
       + '</div>';
     document.body.appendChild(wrap);
     requestAnimationFrame(function () { wrap.classList.add('on'); });

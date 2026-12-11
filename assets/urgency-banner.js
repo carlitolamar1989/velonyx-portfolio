@@ -1,6 +1,5 @@
 /* Velonyx Marketing Banner
- * Auto-injects a thin top-of-page banner surfacing the core $700/$70 offer
- * with the premium-at-budget framing. Fixed position on all viewports, pushes
+ * Auto-injects a thin top-of-page banner with the brand line (no prices). Fixed position on all viewports, pushes
  * the existing fixed nav down by --vx-banner-h. Dismissible per-page-load (no
  * persistence — the brief wants it to reappear on next navigation as a real
  * positioning cue, not a one-time popup).

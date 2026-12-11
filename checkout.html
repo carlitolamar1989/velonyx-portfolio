@@ -28,7 +28,7 @@
 
   <!-- Open Graph -->
   <meta property="og:title" content="Checkout — The Velonyx System">
-  <meta property="og:description" content="Monthly-only plans from $129/mo, no setup fee. After 12 months the price drops and the system is yours — code, data, everything.">
+  <meta property="og:description" content="Plans from $129/mo, no setup fee. After 12 payments, you own it — the code, the data, everything.">
   <meta property="og:image" content="https://velonyxsystems.com/assets/og-social-card.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -40,7 +40,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@velonyxsystems">
   <meta name="twitter:title" content="Checkout — The Velonyx System">
-  <meta name="twitter:description" content="From $129/mo, no setup fee. After 12 months you own it outright.">
+  <meta name="twitter:description" content="From $129/mo, no setup fee. After 12 payments, you own it.">
   <meta name="twitter:image" content="https://velonyxsystems.com/assets/og-social-card.jpg">
 
   <!-- Favicons -->
@@ -59,7 +59,7 @@
     "provider": {
       "@id": "https://velonyxsystems.com/#organization"
     },
-    "description": "Done-for-you AI front desk — monthly-only plans with no setup fee: Essentials $129/mo, Growth $229/mo, Elite $499/mo for the first 12 months, then $70/$150/$350/mo. Custom branded website, 24/7 AI that answers and books on every channel, automated SMS, and an owner portal that installs on the owner's phone as an app (one inbox for every channel, push notifications, Take Over button). After 12 months the client owns the code, design, customer data, and domain.",
+    "description": "We build your website and put AI inside it — no setup fee: Essentials $129/mo, Growth $229/mo, Elite $499/mo for the first 12 payments, then $70/$150/$225/mo and we keep running it. Your AI answers calls and messages, books appointments, takes orders, and follows up. The owner sees every conversation in one portable web app (one inbox, push notifications, take over the conversation, then pass it back to AI). After 12 payments the client owns the code, design, customer data, and domain.",
     "offers": {
       "@type": "Offer",
       "price": "129",
@@ -159,32 +159,6 @@
     .checkout-hero p {
       max-width: 600px; margin: 0 auto;
       color: var(--white-muted); font-size: 1.02rem; line-height: 1.65;
-    }
-
-    /* ── Founding Spots Counter (legacy, currently unused) ── */
-    .spots-counter {
-      max-width: 480px; margin: 8px auto 28px; text-align: center;
-    }
-    .spots-dots {
-      display: flex; justify-content: center; gap: 14px; margin-bottom: 10px;
-    }
-    .spot-dot {
-      display: inline-block; width: 14px; height: 14px; border-radius: 50%;
-      transition: all 0.3s;
-    }
-    .spot-dot.filled {
-      background: var(--gold-btn);
-      box-shadow: 0 0 12px rgba(212, 175, 55, 0.45), inset 0 1px 0 rgba(255,255,255,0.25);
-    }
-    .spot-dot.empty {
-      background: transparent;
-      border: 1.5px solid rgba(212, 175, 55, 0.35);
-    }
-    .spots-label {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 0.72rem; font-weight: 700; letter-spacing: 2.2px; text-transform: uppercase;
-      background: var(--gold-shine); -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent; background-clip: text;
     }
 
     /* ── Order Card ── */
@@ -576,7 +550,8 @@
            *-full3 wired 2026-08-23 (remade by Carlos, verified per-month in-browser):
              essentials-full3 …80s $467/mo x3 · growth-full3 …80t $800/mo x3 · elite-full3 …80u $1,734/mo x3
              (old every-4-months links …80m/…80n/…80o deactivated/archived in Stripe).
-           Month-13 service links (not on this page): …80p $70 · …80q $150 · …80r $350.
+           Month-13 service links (not on this page): …80p $70 · …80q $150 · Elite: NEW $225 link pending
+             (Carlos creates it in Stripe — see docs/PRICING-2026-08.md §6; the old …80r link, at the previous Elite price, gets turned off).
            Until a real URL replaces "#", clicking shows a "being set up" message
            (guard script at the end of the page).
       ═══════════════════════════════════════════════════════════════ -->
@@ -587,15 +562,16 @@
             <div class="pay-tier-name">Essentials</div>
             <div class="pay-tier-tagline">Get Online</div>
             <div class="pay-price">$129 <span>/month</span></div>
-            <div class="pay-monthly">for 12 months &middot; then $70/mo Care plan &mdash; or it&rsquo;s yours</div>
+            <div class="pay-monthly">for 12 months &middot; after 12 payments it&rsquo;s yours, or $70 a month and we keep running it</div>
             <ul class="pay-features">
-              <li>Custom-branded website &mdash; engineered, not templated</li>
-              <li>24/7 AI web chat trained on your business</li>
-              <li>Books appointments on your calendar, texts confirmations</li>
-              <li>Owner portal &mdash; installs on your phone as an app, every channel in one inbox, Take Over button</li>
-              <li>Monthly plain-English report</li>
+              <li>Custom website for your business</li>
+              <li>AI chat on your website, day and night</li>
+              <li>Books appointments and texts confirmations</li>
+              <li>Portable web app: every conversation in one inbox</li>
+              <li>Take over the conversation, then pass it back to AI</li>
+              <li>Monthly report in plain English</li>
               <li><strong>Same-day support</strong> &mdash; message us, we respond the same day</li>
-              <li>300 AI conversations a month included</li>
+              <li>300 AI conversations a month</li>
               <li>After 12 payments you <strong>own it</strong></li>
             </ul>
             <div class="pay-actions">
@@ -611,14 +587,15 @@
             <div class="pay-tier-name">Growth</div>
             <div class="pay-tier-tagline">Leads on Autopilot</div>
             <div class="pay-price">$229 <span>/month</span></div>
-            <div class="pay-monthly">for 12 months &middot; then $150/mo Care plan &mdash; or it&rsquo;s yours</div>
+            <div class="pay-monthly">for 12 months &middot; after 12 payments it&rsquo;s yours, or $150 a month and we keep running it</div>
             <ul class="pay-features">
-              <li>Everything in Essentials</li>
-              <li><strong>Two-way AI texting</strong> &mdash; instant SMS text-back</li>
-              <li><strong>Instagram, Facebook, and WhatsApp</strong> messages answered by the AI</li>
-              <li>Automatic follow-ups when a lead goes quiet</li>
-              <li>Owner alerts by text + email</li>
-              <li>1,000 conversations + 1,000 texts a month included</li>
+              <li>Everything in Essentials, plus:</li>
+              <li><strong>AI on text messages</strong></li>
+              <li><strong>AI on Instagram, Facebook and WhatsApp</strong></li>
+              <li><strong>Online order taking</strong> &mdash; built around your business</li>
+              <li>Automatic follow-ups</li>
+              <li>Alerts by push, text and email</li>
+              <li>1,000 conversations and 1,000 texts a month</li>
             </ul>
             <div class="pay-actions">
               <a href="https://buy.stripe.com/fZu4gB63j7SyaQ6eX0cs80g" data-stripe="growth-monthly" target="_blank" rel="noopener" class="pay-btn pay-btn-full">Start monthly &middot; $229/mo</a>
@@ -632,13 +609,13 @@
             <div class="pay-tier-name">Elite</div>
             <div class="pay-tier-tagline">Your 24/7 AI Front Desk</div>
             <div class="pay-price">$499 <span>/month</span></div>
-            <div class="pay-monthly">for 12 months &middot; then $350/mo Care plan &mdash; or it&rsquo;s yours</div>
+            <div class="pay-monthly">for 12 months &middot; after 12 payments it&rsquo;s yours, or $225 a month and we keep running it</div>
             <ul class="pay-features">
-              <li>Everything in Growth</li>
-              <li><strong>AI Voice Agent</strong> &mdash; answers your calls 24/7</li>
-              <li>Qualifies callers &amp; books on the phone</li>
-              <li>1 AI-produced video per month</li>
-              <li>500 voice minutes a month on top of Growth</li>
+              <li>Everything in Growth, plus:</li>
+              <li><strong>AI answers your phone</strong>, day and night</li>
+              <li>Books appointments and takes orders by phone</li>
+              <li>1 AI-made video every month</li>
+              <li>500 phone minutes a month</li>
             </ul>
             <div class="pay-actions">
               <a href="https://buy.stripe.com/8x27sN63jegW9M2dSWcs80h" data-stripe="elite-monthly" target="_blank" rel="noopener" class="pay-btn pay-btn-full">Start monthly &middot; $499/mo</a>
@@ -653,8 +630,8 @@
         <!-- FOUNDERS -->
         <div class="pay-addon">
           <div>
-            <div class="pay-addon-name">Founders&rsquo; Offer <span>First 2 clients</span></div>
-            <p>Growth or Elite at <strong>half price for months 1&ndash;6</strong> ($114/mo or $249/mo), then the regular rate. In return: a case study and a testimonial. If Carlos offered you a seat, enter the promotion code from your call at checkout.</p>
+            <div class="pay-addon-name">Founders&rsquo; Offer <span>For our first clients</span></div>
+            <p><strong>Half off your first 6 months.</strong> Growth: $114 a month for months 1 to 6, then $229. Elite: $249 a month for months 1 to 6, then $499. In return, we ask for a case study and a testimonial. If Carlos offered you the Founders&rsquo; Offer, enter the promotion code from your call at checkout.</p>
           </div>
           <div class="pay-addon-right">
             <div class="pay-addon-price">50%<span> off &middot; 6 mo</span></div>
@@ -673,7 +650,7 @@
           </div>
         </div>
 
-        <p class="pay-finance-note"><strong>Monthly plan:</strong> your first 12 payments cover the build and the service &mdash; 0% interest from us, no credit check, price locked for the year; <a href="https://billing.stripe.com/p/login/6oU3cx0IZfl0e2i6qucs800" target="_blank" rel="noopener">cancel any time online</a> (during the first 12 months the unpaid build portion &mdash; $59 / $79 / $149 per remaining month &mdash; is due; see the <a href="/refund-policy.html">Refund Policy</a>). After 12 payments the price drops to $70 / $150 / $350 a month, or take the system &mdash; it&rsquo;s yours. <strong>Annual:</strong> 2 months free, paid at once or in three monthly payments at 0% (no third-party lender &mdash; consumer pay-later apps don&rsquo;t cover business purchases, so we finance it ourselves through Stripe); after year one, stay on for the monthly service price or prepay another year at 10 months&rsquo; price. Business credit cards with their own 0% intro periods work at checkout too.</p>
+        <p class="pay-finance-note"><strong>Monthly plan:</strong> your first 12 payments cover the build and the service &mdash; 0% interest from us, no credit check, price locked for the year; <a href="https://billing.stripe.com/p/login/6oU3cx0IZfl0e2i6qucs800" target="_blank" rel="noopener">cancel any time online</a> (during the first 12 months the unpaid build portion &mdash; $59 / $79 / $149 per remaining month &mdash; is due; see the <a href="/refund-policy.html">Refund Policy</a>). After 12 payments it&rsquo;s yours &mdash; or $70 / $150 / $225 a month and we keep running it. <strong>Annual:</strong> 2 months free, paid at once or in three monthly payments at 0% (no third-party lender &mdash; consumer pay-later apps don&rsquo;t cover business purchases, so we finance it ourselves through Stripe); after year one, stay on for the monthly service price or prepay another year at 10 months&rsquo; price. Business credit cards with their own 0% intro periods work at checkout too.</p>
       </section>
 
       <!-- WHAT HAPPENS NEXT -->
@@ -724,7 +701,7 @@
 
         <div class="faq-card">
           <h3>What does the monthly service price cover?</h3>
-          <p>Hosting, SSL, backups, security updates, the AI usage included in your plan, same-day support, and your owner portal. Essentials covers web chat and booking; Growth adds two-way texting, Instagram, Facebook, and WhatsApp messages, and follow-ups; Elite adds the AI voice agent and a monthly AI video.</p>
+          <p>Hosting, SSL, backups, security updates, the AI usage included in your plan, same-day support, and your owner portal. Essentials covers web chat and booking; Growth adds two-way texting, Instagram, Facebook, and WhatsApp messages, and follow-ups; Elite adds AI that answers your phone, order taking by phone, and a monthly AI video. Order taking (Growth and Elite) is built around your business.</p>
         </div>
 
         <div class="faq-card">

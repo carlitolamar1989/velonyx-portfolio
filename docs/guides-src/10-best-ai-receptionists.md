@@ -48,11 +48,11 @@ If you already run your business on GoHighLevel, adding their AI Employee for $9
 
 ### Best done-for-you, every channel in one system: Velonyx Elite
 
-This is our row, so read it with the same skepticism you would read anyone else's self-review: we make money if you pick it. Velonyx Elite is one AI receptionist that answers phone calls with a real-time voice, plus SMS, website chat, Instagram, Facebook, and WhatsApp messages, and it books real appointments on your Google Calendar in the middle of the conversation. It is $499 a month for 12 months with no setup fee, then drops to $350 a month, with lower tiers listed on our [pricing page](/#pricing). If your customers reach you across several channels and you want one system handling all of them, built for you rather than by you, that is the situation we built it for.
+This is our row, so read it with the same skepticism you would read anyone else's self-review: we make money if you pick it. Velonyx Elite is one AI receptionist that answers phone calls with a real-time voice, plus SMS, website chat, Instagram, Facebook, and WhatsApp messages, and it books real appointments on your Google Calendar in the middle of the conversation. It is $499 a month for 12 months with no setup fee, then drops to $225 a month, with lower tiers listed on our [pricing page](/#pricing). If your customers reach you across several channels and you want one system handling all of them, built for you rather than by you, that is the situation we built it for.
 
 ### Best if you want to own the thing you're paying for: Velonyx
 
-Us again, but for a specific reason: as of August 2026, we have not found another vendor in this category that transfers ownership to you at all. Everyone else rents, indefinitely. Here is how ours works. Your 12 monthly payments finance the build of your system, with nothing extra up front. After the twelfth payment, the entire system transfers to your accounts: the code, the database, the phone number, all of it. From then on you own the asset and pay a smaller monthly amount for hosting and upkeep, $70, $150, or $350 depending on tier. The details are on our [ownership page](/ownership.html), and we wrote a full guide on [what owning your AI receptionist actually means](/guides/own-your-ai-receptionist/). If ownership does not matter to you, this pick does not either, and several options above will serve you well.
+Us again, but for a specific reason: as of August 2026, we have not found another vendor in this category that transfers ownership to you at all. Everyone else rents, indefinitely. Here is how ours works. Your 12 monthly payments finance the build of your system, with nothing extra up front. After the twelfth payment, the entire system transfers to your accounts: the code, the database, the phone number, all of it. From then on you own the asset and pay a smaller monthly amount for hosting and upkeep, $70, $150, or $225 depending on tier. The details are on our [ownership page](/ownership.html), and we wrote a full guide on [what owning your AI receptionist actually means](/guides/own-your-ai-receptionist/). If ownership does not matter to you, this pick does not either, and several options above will serve you well.
 
 ## Every pick in one table
 
@@ -65,8 +65,8 @@ All prices as of August 2026, per vendor pricing pages. Every row gets a catch, 
 | Phone only, predictable bill | Goodcall | $79–$249/mo, unlimited minutes | Phone-focused; priced per agent by unique callers; other channels are on you |
 | Callers should hear a human | Smith.ai human receptionists or Ruby | $300–$2,100/mo; $250–$1,725/mo | Per-minute economics — costs climb fast with volume |
 | Already pay for an all-in-one platform | GoHighLevel AI Employee or Podium | $97/mo add-on atop $97–$497 platform; ~$399–599 + $99–399 add-on | Poor first purchase; usage billed extra (GHL) or annual contracts (Podium); rented sub-account |
-| Every channel, done for you | Velonyx Elite (our product) | $499/mo, then $350 after 12 payments | Flat monthly is overkill at very low volume; voice requires our top tier |
-| Own what you're paying for | Velonyx, any tier (our product) | $129–$499/mo, then $70–$350 after transfer | Ownership takes 12 payments; leave early and you owe the remaining build portion |
+| Every channel, done for you | Velonyx Elite (our product) | $499/mo, then $225 after 12 payments | Flat monthly is overkill at very low volume; voice requires our top tier |
+| Own what you're paying for | Velonyx, any tier (our product) | $129–$499/mo, then $70–$225 after transfer | Ownership takes 12 payments; leave early and you owe the remaining build portion |
 
 ## How to actually choose
 

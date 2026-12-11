@@ -1,4 +1,11 @@
-# Velonyx Pricing — proposal v3 (2026-08-16)
+# Velonyx Pricing — v3 (2026-08-16), updated to match the printed flyers 2026-12-11
+
+> **2026-12-11 — flyer match.** The two printed flyers are the source of truth. Changes in this file:
+> **Elite after 12 payments is $225/mo** (was $350); the **Founders' Offer is "for our first clients"**
+> with **no seat count anywhere**; **order taking** added (Growth: online order taking · Elite: orders by
+> phone); prepaid year after year 1 for Elite is $2,250. **Still open (waiting on Carlos):** whether the
+> Elite build portion ($149), pay-in-full ($5,200), 3 × $1,734 and early-payoff numbers change — they are
+> unchanged until he decides. Stripe: Carlos creates the new $225 Elite service price + link by hand (§6).
 
 **Status:** APPROVED by Carlos 2026-08-16 and LIVE on velonyxsystems.com (homepage #pricing, checkout, financing, JSON-LD), in `core/pricing.ts`, and in the SOW template. Changes from v3 proposal: Founders' Offer applies to **Growth and Elite**; Growth badged "Most popular"; annual 10-for-12 offered after year 1; **No third-party BNPL** — Affirm/Afterpay/Klarna exclude B2B and Stripe has no US B2B pay-later method as of Aug 2026 (Capchase Pay was withdrawn); financing is built in via Stripe: monthly plan, or annual price paid at once or in 3 monthly payments at 0% (Stripe subscription-schedule installments).
 
@@ -11,17 +18,18 @@ No big upfront fee. One monthly price for 12 months (the build is spread into it
 |---|---|---|---|
 | **Monthly, months 1–12** | **$129/mo** | **$229/mo** | **$499/mo** |
 | — build portion | $59 | $79 | $149 |
-| — service portion | $70 | $150 | $350 |
-| **Month 13 onward** — the Care plan (or own it and leave) | **$70/mo** | **$150/mo** | **$350/mo** (was $400; lowered 2026-08-16 — Elite's drop was only −20% vs −46%/−34%; now −30%. Sales line: "Growth $150 + AI Video $200 = $350, voice included") |
+| — service portion (year 1 split; for Elite this no longer equals the after-12 price — build split is an open decision, see note at top) | $70 | $150 | $350 |
+| **After 12 payments** — the Care plan (or own it and leave) | **$70/mo** | **$150/mo** | **$225/mo** (flyer price, set 2026-12-11; was $350 from 2026-08-16 and $400 before that) |
 | **Pay year 1 in full — 2 months free** | **$1,400** (save $148) | **$2,400** (save $348) | **$5,200** (save $788) |
 | Cancel early (months 1–12) | remaining build months × $59 | × $79 | × $149 |
-| What's in it | Branded website · AI web chat · booking on your calendar + SMS confirmations · owner portal + monthly report · same-day support · 300 AI conversations/mo | + two-way SMS AI · Instagram, Facebook, and WhatsApp messages · automatic follow-ups · owner alerts · 1,000 conversations + 1,000 texts/mo | + AI voice agent that answers calls · 1 AI video/mo · +500 voice minutes/mo |
+| What's in it (flyer wording) | Custom website · AI chat on your website, day and night · books appointments and texts confirmations · portable web app: every conversation in one inbox · take over the conversation, then pass it back to AI · monthly report in plain English · same-day support · 300 AI conversations a month | + AI on text messages · AI on Instagram, Facebook and WhatsApp · **online order taking** · automatic follow-ups · alerts by push, text and email · 1,000 conversations and 1,000 texts a month | + AI answers your phone, day and night · **books appointments and takes orders by phone** · 1 AI-made video every month · 500 phone minutes a month |
 | After year 1 | you own it | you own it | you own it |
 
 - **Price lock:** the monthly rate never rises during the first 12 months.
 - **Care plan (named 2026-09-11):** the month-13+ service price. Covers hosting, security updates, the AI usage in the plan, same-day support, and improvements. Same-day support is included in every plan from day one.
 - **Channel wording (standing rule, 2026-09-11):** customer-facing copy says "Instagram, Facebook, WhatsApp, and text messages" — never "Messenger". WhatsApp is a Growth feature (moved from Elite 2026-09-11).
-- **Annual after year 1** (optional): 10 months' price for 12 ($700 / $1,500 / $3,500).
+- **Annual after year 1** (optional): 10 months' price for 12 ($700 / $1,500 / $2,250).
+- **Order taking (2026-12-11):** built around each client's business — the ordering flow, the kitchen screen (paid orders only) and the hookup to the client's own payment system are part of that client's build, not a switch in the product. Site and AI wording: "we build it for you" and "we integrate with your payment system".
 - **AI Video add-on:** $200/mo, standalone or on any plan (unchanged).
 - **Single channel / custom (e.g., WhatsApp only, Facebook only, voice only):** contact Carlos for a quote. Internal floor so the packages stay the better deal: single messaging channel from **$199/mo**, voice-only from **$349/mo**, 12-month term, no ownership transfer on standalone channels. Say on the site: "Most businesses find a full plan is the better deal."
 
@@ -33,15 +41,15 @@ No big upfront fee. One monthly price for 12 months (the build is spread into it
 
 **Why no Affirm/Afterpay/Klarna (verified 2026-08-16):** all three prohibit B2B on Stripe; Stripe's current pay-later list has no US B2B method (Capchase Pay withdrawn; Billie/Mondu/Kriya are EU/UK only); off-Stripe B2B lenders (Credit Key, Resolve, Two) require wholesale volume. Business buyers who want outside financing can use a business credit card (0% intro offers) at checkout — we accept cards + ACH.
 
-## 3. Founders' offer — first two clients only
+## 3. Founders' Offer — for our first clients
 
 **Growth or Elite at half price for six months.** (AI Video perk removed 2026-09-11 — video is Elite-only or the $200/mo add-on.)
 - Growth: months 1–6 **$114/mo** (instead of $229) · Elite: months 1–6 **$249/mo** (instead of $499)
 - Months 7–12: regular rate ($229 / $499); video optional at $200
-- Month 13+: $150 / $350 — or take ownership
+- After 12 payments: $150 / $225 — or take ownership
 - Value: Growth **$690 off**, Elite **$1,500 off** year 1. Standard 12-month term (build portion $79 / $149 if they leave early).
 - In return: a case study + testimonial + logo/portfolio permission, and 30-minute feedback call at month 3.
-- Only 2 seats; goes away when both are signed. Handled personally by Carlos (no code on the site — "Ask about the Founders' offer").
+- Public wording (flyers, 2026-12-11): **"Founders' Offer: for our first clients. Half off your first 6 months."** Never publish or say a seat/spot count — on the site, in the pop-up, or from the AI. If someone asks how many are left, the answer is "it's for our first clients" plus an invitation to book a free consultation. Carlos decides privately who gets it (the Stripe promotion code can still carry its own redemption limit). Essentials is not part of the offer.
 - If a founder wants to pay in full: Carlos quotes (suggest $3,900).
 
 ## 4. Why these numbers (research, Aug 2026)
@@ -71,6 +79,6 @@ Homepage `#pricing` (three cards + "ways to pay" strip + founders' callout), `ch
 | 10 AI Video add-on $200/mo | https://buy.stripe.com/9B6dRbdvL3Cif6m16acs80i | ✅ | ✅ `aivideo-sub` |
 | 11 Essentials — Service (13+) $70/mo | https://buy.stripe.com/bJedRbajzfl0aQ62aecs80p | ✅ | — (send at month 13) |
 | 12 Growth — Service (13+) $150/mo | https://buy.stripe.com/7sYaEZajz7Sy4rI6qucs80q | ✅ (no terms checkbox) | — |
-| 13 Elite — Service (13+) $350/mo | https://buy.stripe.com/5kQfZj0IZgp42jAdSWcs80r | ✅ (no terms checkbox) | — |
+| 13 Elite — Service (13+) **$225/mo** | **NEW LINK PENDING** — Carlos creates the $225 price + link in Stripe (steps given 2026-12-11) and pastes it here. The old link …80r (previous Elite service price) must be turned off. | ⏳ | — |
 
 Status 2026-08-23: limit-3 CONFIRMED by Carlos on links 7–9; old …80m/n/o deactivated; promo codes confirmed ON (Growth/Elite/AI Video); customer portal link ACTIVE: https://billing.stripe.com/p/login/6oU3cx0IZfl0e2i6qucs800 (wired: NEXT_PUBLIC_STRIPE_PORTAL_URL on flagship → portal Settings 'Manage or cancel', + cancel links on checkout/financing). LAST STEP: Carlos creates a restricted Stripe key (Prices/Products/Invoices/Customers: Read · Subscriptions: Write · Webhook Endpoints: Write) and runs scripts/wire-billing.sh. Optional: terms checkbox on links 12–13.
