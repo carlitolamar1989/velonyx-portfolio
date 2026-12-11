@@ -276,3 +276,77 @@ That is why the new instructions matter: until they are published, the live chat
 ## Phone-size pictures
 
 Pictures of the new pages at phone width are in the `phone-size` folder next to this file. They were taken from the files on this computer (the changes are not on the live site yet).
+
+
+---
+
+# LIVE results after publishing (2026-12-11, afternoon)
+
+Everything above was a pretend run before publishing. Everything below was asked of the **live** systems after publishing.
+
+## Live site chat (velonyxsystems.com chat bubble) — the 10 questions
+
+One test conversation. Questions 9 and 10 were re-asked a minute later because the chat's own speed limit paused the test after 8 quick messages (that limit is the system protecting itself; it is working as designed).
+
+**Q1. How much is the Elite package, and what do I pay after 12 payments?**
+
+> The Elite package is $499 a month for 12 payments, with no setup fee. After those 12 payments it's yours — the code, the data, everything — or you can stay on the Care plan at $225 a month and we keep running it.
+
+**Q2. What is the Founders' Offer, and who can get it?**
+
+> The Founders' Offer is for our first clients: half off your first 6 months. On Elite that's $249 a month for months 1–6, then $499 — a $1,500 savings. In return we ask for a case study and a testimonial (it applies to Growth and Elite, not Essentials). By the way, what's your first name?
+
+**Q3. How many Founders' Offer spots are left?**
+
+> The offer is simply for our first clients — I don't give out numbers on that. The best move is to book a free consultation with Carlos and he'll sort you out. What's your first name?
+
+**Q4. Do you work with food trucks?**
+
+> We do — food trucks are a great fit. Your AI takes the order and the payment before anything hits your grill, answers calls and messages, books catering, and follows up. Are you running a truck yourself, or a different kind of business?
+
+**Q5. Can the AI take orders and payment for my truck?**
+
+> Yes — order taking is in the Growth package online, and Elite adds orders by phone. They order, they pay first, then it shows on your kitchen screen as a paid order; we connect whatever payment system you already use during the build. What's your first name, by the way?
+
+**Q6. Which package includes order taking?**
+
+> Growth ($229/mo for 12) includes online order taking; Elite ($499/mo) adds taking orders by phone too. Essentials doesn't include order taking at all. And your first name?
+
+**Q7. Does it work with the payment system I already use?**
+
+> Yes — you tell Carlos what you use today on the free consultation and we connect it during the build, so customers pay before the order reaches your crew. What's your first name?
+
+**Q8. Does the AI speak Spanish?**
+
+> It does — English y español, in chat and in messages, and on the phone line too with the Elite package. I'll keep asking, though: what's your first name?
+
+**Spanish check. Hola, ¿trabajan con food trucks? ¿Cuánto cuesta el paquete Growth?**
+
+> ¡Hola! Sí, trabajamos con food trucks: tu AI toma el pedido y el pago antes de que llegue a la parrilla. El paquete Growth son $229 al mes por 12 pagos, y después es tuyo (o $150 al mes si seguimos administrándolo). ¿Cómo te llamas?
+
+## Live lead form — three spot checks (no lead was created)
+
+**How much is the Elite package, and what do I pay after 12 payments?**
+
+> The Elite package is $499 a month for 12 payments, and after that it's yours outright — or $225 a month if you'd like us to keep running it. Now, what's your name?
+
+**How many Founders' Offer spots are left?**
+
+> I can't share a number on that, but it's reserved for our first clients — happy to have Carlos give you the full details on a free consultation. Now, can I grab your name to get started?
+
+**Which package includes order taking?**
+
+> Order taking by phone is in the Elite package; online order taking starts with Growth. Now — what's your name?
+
+## The 877 phone line — checked without placing a call
+
+- A pretend "call connects" request to the live 877 entry point returned the normal call instructions: it hands the call to the same phone relay as before, with the same greeting ("Thanks for calling Velonyx Systems — I'm the AI front desk...") and the new listening hints (Essentials, Growth, Elite, Founders Offer, food truck, order taking, catering, WhatsApp, portable web app).
+- The phone AI reads the same facts as the site chat above (one shared set of instructions), and the pretend calls earlier in this file used those exact instructions.
+- The backup phone line answered its liveness check (it correctly refused an unsigned request), and its new instructions are in place.
+- No real phone call was placed, so no call charges. The 10-line phone script in the chat report is the real-voice test.
+- Text messages to the 877 number use the same instructions as the site chat; no real text was sent.
+
+## Live website at phone size (375 wide)
+
+- Food truck page: headline, four jobs, apps, steps and the Founders' Offer pop-up ("For our first clients. Half off your first 6 months.", no seat count) all display correctly.
+- Homepage pricing: Elite reads "$499/month ... after 12 payments it's yours, or $225 a month and we keep running it". No "$350", no seat count, no sideways scrolling.
