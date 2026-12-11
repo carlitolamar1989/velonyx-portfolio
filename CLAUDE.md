@@ -51,8 +51,11 @@ velonyxsystems.com and **1-877-317-8643**. The site, the AI and the billing must
 - **Elite year-one numbers did not change (decided 2026-12-11):** build part $149 a month, pay in full
   $5,200, 3 × $1,734, early payoff = months left × $149. In year one $499 = $149 build + $350 service; the
   Care plan after 12 payments is $225. The "350" inside the SOW's year-one split is correct, not stale.
-  New legal wording (the "price after 12 payments" sentence, online ordering) is still waiting on Carlos's
-  reviewer: `docs/flyer-match-2026-12-11/HOLD-ITEMS.md`.
+  **The Elite Care plan ($225) still includes the monthly AI-made video and the 500 phone minutes** (Carlos,
+  2026-12-11). The contract pages now say the price after 12 payments is "the Care plan price in your SOW
+  (never more than the Service Portion)", and carry an order-taking and payments clause (client is the
+  merchant of record; Velonyx is not a payment processor). That wording went live 2026-12-11 on Carlos's
+  instruction; it has not been reviewed by a lawyer yet. Before/after: `docs/flyer-match-2026-12-11/HOLD-ITEMS.md`.
 - **Founders' Offer:** "for our first clients. Half off your first 6 months." Growth $114, Elite $249 for
   months 1–6. In return: a case study and a testimonial. **Never show a seat/spot count anywhere.**
   Essentials is not part of it. AI video stays Elite-only (or the $200/mo add-on).

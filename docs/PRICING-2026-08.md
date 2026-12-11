@@ -6,7 +6,8 @@
 > phone); prepaid year after year 1 for Elite is $2,250. **Decided 2026-12-11 (Carlos said go ahead;
 > the no-change option stands):** the Elite build portion ($149), pay-in-full ($5,200), 3 × $1,734 and
 > early payoff (months left × $149) stay exactly as they were. In year one $499 = $149 build + $350 service;
-> after 12 payments the Care plan is $225. Stripe: Carlos creates the new $225 Elite service price + link by hand (§6).
+> after 12 payments the Care plan is $225. **The Elite Care plan keeps the monthly AI-made video and the
+> 500 phone minutes** (Carlos, 2026-12-11). Stripe: Carlos creates the new $225 Elite service price + link by hand (§6).
 
 **Status:** APPROVED by Carlos 2026-08-16 and LIVE on velonyxsystems.com (homepage #pricing, checkout, financing, JSON-LD), in `core/pricing.ts`, and in the SOW template. Changes from v3 proposal: Founders' Offer applies to **Growth and Elite**; Growth badged "Most popular"; annual 10-for-12 offered after year 1; **No third-party BNPL** — Affirm/Afterpay/Klarna exclude B2B and Stripe has no US B2B pay-later method as of Aug 2026 (Capchase Pay was withdrawn); financing is built in via Stripe: monthly plan, or annual price paid at once or in 3 monthly payments at 0% (Stripe subscription-schedule installments).
 
