@@ -2,61 +2,50 @@
   Velonyx Systems LLC
   Founder & Operator: Carlos Glover
   Tagline: Your Legacy, Engineered With Precision
-  Positioning: We engineer premium digital systems for ambitious businesses.
+  Positioning: The future of business runs on AI.
   Phone: (877) 317-8643
   Email: admin@velonyxsystems.com
-  Location: San Diego, CA · serves the entire United States remotely
+  Location: San Diego, CA · serves businesses worldwide
 
 /* PRODUCT */
-  Premium digital systems for businesses that refuse to look and operate like
-  everyone else. We design and engineer custom-built platforms — branded
-  websites, integrated payment platforms, customer dashboards, and admin
-  tools — engineered around how each business actually runs.
+  Velonyx Systems is an AI and web company. We build your website and put AI
+  inside it. Your AI works the front desk day and night, while you keep working.
 
-  Specializing in home service operators (garage door, HVAC, plumbing,
-  electrical, landscaping, and other field-service businesses). Custom
-  builds available for any business ready to level up.
+  What your AI does:
+    - Answers calls and messages
+    - Books appointments
+    - Takes orders
+    - Follows up
 
-  One connected system, branded as you, owned by you:
-    - Custom-built, branded customer-facing website (one feature inside the system, not the product)
-    - Integrated payment system (Stripe + Apple Pay + Google Pay)
-    - Customer financing / BNPL (Klarna, Affirm, Afterpay) at customer checkout
-    - Customer management dashboard
-    - Admin tools you run from your phone
-    - SMS automation (Twilio)
-    - Online booking (Calendly)
-    - Local SEO foundation (schema, sitemap, geo, OG/Twitter)
-    - Production hosting, SSL, automated backups, performance monitoring
+  We put your AI inside the apps your customers already use:
+    Instagram, Facebook, WhatsApp, text messages, your website, and phone.
 
-/* OFFER (Founding Member pricing — first 5 customers only) */
-  $3,000 one-time build · $100/month to keep everything running
-  Locked in for life if you're one of the first 5 founding customers.
-  After that: $5,000 build · $200/month.
-  Yours forever — not rented, not licensed, not locked in.
+  We build it for you, you see every conversation in one portable web app,
+  and after 12 payments, you own it. Any business, anywhere.
 
-/* POSITIONING */
-  Stop renting your business tools. Start owning your infrastructure.
-  Engineered legacies, not rented software.
-  One integrated platform. Branded as you. Owned by you.
+/* PACKAGES */
+  Essentials $129 a month · Growth $229 a month · Elite $499 a month, for 12 months.
+  After 12 payments it's yours, or $70 / $150 / $225 a month and we keep running it.
+  No setup fee. Price locked for the year. No interest and no credit check.
+
+  Founders' Offer, for our first clients: half off your first 6 months
+  (Growth $114 a month, Elite $249 a month). In return, we ask for a case
+  study and a testimonial.
 
 /* TECHNOLOGY */
   Site: Static HTML / CSS / Vanilla JS
   Hosting: GitHub Pages (apex velonyxsystems.com)
-  Fonts: Space Grotesk + DM Sans (Google Fonts)
+  Fonts: Space Grotesk + DM Sans (self-hosted)
   Analytics: GA4 (gated by CCPA cookie consent)
   Pixels: Meta Pixel (gated by CCPA cookie consent)
   Schema: Schema.org JSON-LD on every page
-  Maps: OpenStreetMap embeds for service-area pages
 
 /* CONTACT */
-  Book a free 20-minute consultation: https://velonyxsystems.com/book.html
-  See pricing: https://velonyxsystems.com/#pricing
-  Financing: https://velonyxsystems.com/financing.html
-  GitHub: https://github.com/carlitolamar1989/velonyx-portfolio
+  Book a free consultation: https://velonyxsystems.com/book.html
+  See the packages: https://velonyxsystems.com/#pricing
+  How payment works: https://velonyxsystems.com/financing.html
 
 /* CREDIT */
   Built and operated by Carlos Glover
-  Designed with precision, copy edited for plain English, shipped with SEO
 
-  Want a premium digital system engineered for your business?
-    https://velonyxsystems.com/book.html
+  Your Legacy, Engineered With Precision.

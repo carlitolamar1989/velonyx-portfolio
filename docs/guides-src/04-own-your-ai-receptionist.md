@@ -72,7 +72,7 @@ None of these are rare events in software. You don't buy insurance because disas
 
 The structure is straightforward. You pick a plan: Essentials at $129/mo, Growth at $229/mo, or Elite at $499/mo. There's no setup fee, because the build cost is financed into the first 12 payments at 0%. The details are on [the pricing section](/#pricing) and [the financing page](/financing.html).
 
-After the 12th payment, ownership transfers and you choose your path. Either the price drops to $70, $150, or $350 per month and Velonyx keeps maintaining, improving, and hosting everything, or you take the whole system into your own accounts and pay only the direct provider costs.
+After the 12th payment, ownership transfers and you choose your path. Either the price drops to $70, $150, or $225 per month and Velonyx keeps maintaining, improving, and hosting everything, or you take the whole system into your own accounts and pay only the direct provider costs.
 
 Two protections are built into the contract. If you cancel early, you owe only the remaining build portion, not the future subscription months. And a continuity clause covers the scenario where Velonyx itself couldn't continue: the transfer process is contractually defined, so your path to ownership doesn't depend on the company's fortunes.
 

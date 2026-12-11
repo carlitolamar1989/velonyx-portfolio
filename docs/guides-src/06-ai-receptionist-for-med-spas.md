@@ -56,7 +56,7 @@ Here is what the routine actually looks like, question by question.
 
 Beyond answering, a good system does three quieter jobs. It texts confirmations and your standard prep instructions after booking, so people show up ready. It sends reminders before the appointment, and when someone replies "actually, can we move it," it reschedules instead of leaving you with an empty room. And it follows up on leads that went quiet: a polite check-in a few days after someone asked about pricing and drifted off.
 
-None of this replaces your team. Your front desk still runs the room, and a good system includes a take-over button so a human can jump into any conversation at any moment. If you want to see how this feels before talking to anyone, the [Velonyx Playground](https://velonyx-playground.vercel.app) lets you chat, text, or call a live AI receptionist right now, no signup.
+None of this replaces your team. Your front desk still runs the room, and a good system lets a human take over the conversation at any moment, then pass it back to AI. If you want to see how this feels before talking to anyone, the [Velonyx Playground](https://velonyx-playground.vercel.app) lets you chat, text, or call a live AI receptionist right now, no signup.
 
 ## A Tuesday With an AI Front Desk
 
@@ -80,7 +80,7 @@ The fit is strongest when inquiries outrun your capacity to answer them: DMs pil
 
 As of August 2026, per vendor pricing pages, the market falls into three bands: chat-only AI tools run about $39 to $99 per month, AI that covers chat plus texting and social DMs runs about $99 to $299, and done-for-you services that include AI voice calls run about $297 to $997. Human answering services cost more still, often $300 to $2,100 per month depending on call volume. We break the whole landscape down in our [AI receptionist cost guide](/guides/ai-receptionist-cost/).
 
-For most med spas, the right Velonyx fit is Growth at $229/mo, which covers website chat, two-way texting, Instagram, Facebook, and WhatsApp messages, real-calendar booking, and automatic follow-ups. If you also want the phone answered with a real-time AI voice, Elite at $499/mo adds that. One line of honest disclosure: those are 12-month rates with no setup fee, after which the price drops (to $150 and $350) and the entire system, code, database, and phone number, [transfers to you outright](/ownership.html). Full plan details are on our [pricing page](/#pricing), and the med spa specifics live on our [med spa industry page](/industries/med-spa/).
+For most med spas, the right Velonyx fit is Growth at $229/mo, which covers website chat, two-way texting, Instagram, Facebook, and WhatsApp messages, real-calendar booking, and automatic follow-ups. If you also want the phone answered with a real-time AI voice, Elite at $499/mo adds that. One line of honest disclosure: those are 12-month rates with no setup fee, after which the price drops (to $150 and $225) and the entire system, code, database, and phone number, [transfers to you outright](/ownership.html). Full plan details are on our [pricing page](/#pricing), and the med spa specifics live on our [med spa industry page](/industries/med-spa/).
 
 ## FAQ
 

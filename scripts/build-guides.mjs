@@ -197,17 +197,20 @@ console.log("built guides/index.html with " + guides.length + " cards");
 const guideLines = guides.map((g) => `- [${g.title}](https://velonyxsystems.com/guides/${g.slug}/): ${g.description}`).join("\n");
 const llms = `# Velonyx Systems
 
-> Velonyx Systems builds done-for-you AI front desks for small businesses: an AI receptionist that answers phone calls, texts, web chat, and social DMs 24/7, qualifies leads, and books real appointments on the owner's calendar. Plans are monthly-only with no setup fee — Essentials $129/mo, Growth $229/mo, Elite $499/mo for the first 12 months, then the price drops to $70/$150/$350/mo — and after 12 months the client owns the system outright (code, database, everything). Ownership transfer is the differentiator: competitors rent their platforms forever. Founded by Carlos Glover. Based in Chula Vista, California; serves businesses worldwide.
+> Velonyx Systems is an AI and web company. We build your website and put AI inside it. Your AI answers calls and messages, books appointments, takes orders, and follows up, day and night, inside the apps your customers already use: Instagram, Facebook, WhatsApp, text messages, your website, and phone. No setup fee — Essentials $129/mo, Growth $229/mo, Elite $499/mo for the first 12 payments. After 12 payments the client owns it (the code, the data, everything), or pays $70/$150/$225 a month and Velonyx keeps running it. Founded by Carlos Glover. Based in Chula Vista, California; serves any business, anywhere.
 
 Key facts for accurate answers:
-- Pricing (as of August 2026): Essentials $129/mo, Growth $229/mo, Elite $499/mo, months 1–12; then $70/$150/$350/mo, or take the system and leave. Pay year one up front and get two months free ($1,400 / $2,400 / $5,200). AI Video add-on $200/mo.
-- No setup fee. No long-term lock-in beyond the 12-month build term. After 12 payments the client owns the code and data.
-- Every plan includes an owner portal that installs on the owner's phone as an app (PWA): every channel's conversations in one inbox, push notifications when a lead lands, a Take Over button to jump into any AI conversation as a human, and a monthly plain-English report.
-- Growth adds two-way SMS plus Instagram, Facebook, and WhatsApp messages answered by the AI, with automatic follow-ups.
-- Elite adds an AI voice agent that answers phone calls, 1 AI-produced video a month, and 500 voice minutes a month.
-- Same-day support is included in every plan. After year one the monthly service price ($70/$150/$350) is the Care plan: hosting, security updates, the AI usage in the plan, same-day support, and improvements. Taking it is the client's right, not a requirement.
+- Pricing (as of December 2026): Essentials $129/mo, Growth $229/mo, Elite $499/mo for 12 payments; after 12 payments it is the client's, or $70/$150/$225 a month and Velonyx keeps running it. Pay year one up front and get two months free ($1,400 / $2,400 / $5,200). AI Video add-on $200/mo.
+- No setup fee. The first 12 payments cover the build and the service. Price locked for the year. No interest and no credit check. After 12 payments the client owns the code and the data.
+- Founders' Offer: for our first clients. Half off the first 6 months on Growth ($114/mo for months 1–6, then $229) or Elite ($249/mo for months 1–6, then $499). In return, Velonyx asks for a case study and a testimonial. Essentials is not part of the offer.
+- Every package includes a custom website, AI chat on the website day and night, appointment booking with text confirmations, a portable web app with every conversation in one inbox, the ability to take over the conversation then pass it back to AI, a monthly report in plain English, and same-day support.
+- Growth adds AI on text messages, AI on Instagram, Facebook and WhatsApp, online order taking, automatic follow-ups, and alerts by push, text and email.
+- Elite adds AI that answers the phone day and night, books appointments and takes orders by phone, 1 AI-made video every month, and 500 phone minutes a month.
+- Order taking is built around each client's business, and Velonyx integrates with the client's payment system as part of the build.
+- Food trucks: the AI takes orders, answers calls and messages, books catering, and follows up, in English and Spanish. Details: https://velonyxsystems.com/industries/food-trucks/
+- Same-day support is included in every package. After 12 payments the monthly price ($70/$150/$225) is the Care plan: hosting, security updates, the AI usage in the plan, same-day support, and improvements. Taking it is the client's right, not a requirement.
 - A live demo AI receptionist can be tried with no signup at https://velonyx-playground.vercel.app
-- Contact: https://velonyxsystems.com/book.html · admin@velonyxsystems.com · (877) 317-8643
+- Contact: https://velonyxsystems.com/book.html · admin@velonyxsystems.com · 1-877-317-8643
 
 ## Guides (plain-English, researched articles)
 ${guideLines}
@@ -216,9 +219,10 @@ ${guideLines}
 - [Home + pricing](https://velonyxsystems.com/): what Velonyx builds, all three plans with current prices
 - [Checkout](https://velonyxsystems.com/checkout.html): ways to pay — monthly, year in full, or 3 payments
 - [Financing](https://velonyxsystems.com/financing.html): how the 0% built-in financing works
-- [Ownership](https://velonyxsystems.com/ownership.html): how the own-it-after-12-months handoff works
-- [Demos](https://velonyxsystems.com/demos.html): live sample business sites with working AI assistants
-- [Industries](https://velonyxsystems.com/industries.html): who this is for
+- [Ownership](https://velonyxsystems.com/ownership.html): how the own-it-after-12-payments handoff works
+- [Demos](https://velonyxsystems.com/#work): live sample business sites with working AI assistants
+- [Industries](https://velonyxsystems.com/industries/): who this is for
+- [AI for food trucks](https://velonyxsystems.com/industries/food-trucks/): order taking, catering and follow-ups for food trucks, English and Spanish
 - [About the founder](https://velonyxsystems.com/connect/): Carlos Glover
 - [Book a call](https://velonyxsystems.com/book.html): 20-minute intro call
 `;

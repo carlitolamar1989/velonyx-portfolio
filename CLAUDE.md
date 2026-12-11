@@ -27,15 +27,47 @@ A marketing site for **Velonyx Systems**. As of **June 16, 2026** the site is **
 an aspirational, worldwide message: the hero is *"The Future of Business Runs on AI."* — eyebrow
 *"The businesses that embrace AI win,"* subhead *"A custom AI that works while you do."* The buyer is
 **any business owner, anywhere in the world** (no industry/geo targeting); the pitch is empowerment, not
-fear. Core promise: a custom AI that does the work of a help desk / assistant — answers chat + phone
-24/7, captures, qualifies, and books leads, and runs the busywork — so owners scale **without hiring**.
+fear. Core promise (flyer wording, Dec 2026): *"We build your website and put AI inside it."* The AI
+does **four jobs** — answers calls and messages, books appointments, takes orders, follows up — inside
+the apps customers already use (Instagram, Facebook, WhatsApp, text messages, your website, phone).
 
 > **⚠️ Retired framing — do NOT reintroduce:** "Never Miss Another Lead" and all fear/loss language
 > ("leads slip," "78% first to respond," "losing money"); home-services / trades targeting (HVAC,
 > plumbing, electrical, garage doors, "under a sink/truck" + those keywords + JSON-LD `serviceType`);
-> San Diego / local / `geo.*` meta (areaServed is now "Worldwide"); and the rent-vs-own angle
-> ("yours to own," "own it," "no rent"). The 6 demo cards (Garage Door Kings, etc.) stay — they're
-> intentional cross-industry *examples* that prove the AI works for any business.
+> San Diego / local / `geo.*` meta (areaServed is now "Worldwide"). The 6 demo cards (Garage Door
+> Kings, etc.) stay — they're intentional cross-industry *examples* that prove the AI works for any business.
+>
+> **✅ Ownership IS current messaging (corrected 2026-12-11).** "After 12 payments, you own it. The code,
+> the data, everything." is printed on the flyers and must stay on the site. An older version of this
+> note said the ownership wording was retired — that was stale. Keep it aspirational (what you gain),
+> not fear-based (no "stop renting" scare lines).
+
+### 📄 The printed flyers are the source of truth (2026-12-11)
+Two flyers are in the field (general Velonyx flyer + food truck flyer). They send people to
+velonyxsystems.com and **1-877-317-8643**. The site, the AI and the billing must say what the flyers say.
+- **Prices:** Essentials $129 · Growth $229 · Elite $499 a month for 12 payments. No setup fee. After 12
+  payments it's yours, or **$70 / $150 / $225** a month and we keep running it. (Elite was $350 before
+  2026-12-11 — if you see $350 anywhere, it's stale.)
+- **Founders' Offer:** "for our first clients. Half off your first 6 months." Growth $114, Elite $249 for
+  months 1–6. In return: a case study and a testimonial. **Never show a seat/spot count anywhere.**
+  Essentials is not part of it. AI video stays Elite-only (or the $200/mo add-on).
+- **Order taking:** "Online order taking" is in Growth; Elite adds "Books appointments and takes orders by
+  phone"; Essentials has none. Order taking, the kitchen screen and the payment hookup are **built for each
+  client** — say "we build it for you" and "we integrate with your payment system"; never imply it is a
+  switch that is already on.
+- **Food trucks are a campaign, not the company.** Page: `/industries/food-trucks/`. The Carlito's Way demo
+  (`/demos/foodtruck/`) is a sample site: English only, no real payment, no kitchen screen — never promise
+  the demo does those. Never name or link the private client order-taking demo on the public site.
+- **Spanish ("English y español" is on the food truck flyer):** chat and text messages answer in Spanish
+  today (tested 2026-12-11). A Spanish-and-English phone line that stays in the caller's language was built
+  and tested 2026-12-11 on the private client demo's own phone relay; it is **not in the master platform
+  template yet**, so the 877 line still speaks English and offers to continue in Spanish by text. Site copy
+  says "we set up your phone line in both languages" (a build step). Don't claim the 877 line speaks
+  Spanish until the template has it.
+- **This repo is PUBLIC on GitHub.** Never copy files from the private platform projects into it.
+- **Word rules:** always "portable web app" (never "PWA"); channels are "Instagram, Facebook, WhatsApp, and
+  text messages" (never "Messenger"); the feature is "take over the conversation, then pass it back to AI";
+  say "the Elite package" (never "Go Elite"); no company logos for the apps — names as text.
 
 Underneath the message, the actual product is the same **custom platform**: branded website + AI chatbot
 + AI voice agent + lead automation + booking + payments + customer financing + SMS + an owner dashboard.
@@ -55,21 +87,19 @@ new positioning (rank for "AI for business / custom AI system," not local/trades
 
 ## Funnel & pricing (current)
 
-**Funnel = book a call.** There is **no live self-serve payment** on the site right now.
-- Primary CTAs open the floating lead-form widget (`data-vx-form-open`) → POSTs a lead.
-- `book.html` is the real booking step — an inline **Calendly** embed (`calendly.com/admin-velonyxsystems/30min`).
-- `checkout.html` and `financing.html` are informational; their CTAs route to **`/book.html`** ("book a
-  call and we'll send the secure link"). They must **not** present "Pay now / Go to checkout" dead-ends.
+**Funnel = book a free consultation first.** Primary CTAs open the floating lead-form widget
+(`data-vx-form-open`) → POSTs a lead. `book.html` is the booking step — an inline **Calendly** embed
+(`calendly.com/admin-velonyxsystems/30min`).
+- `checkout.html` holds the **live Stripe Payment Links** (monthly, year in full, 3 payments, AI Video).
+  The full table of links is in `docs/PRICING-2026-08.md` §6. Carlos creates and changes Stripe by hand —
+  **never change anything in Stripe from code or a session.**
 
-**Pricing (three tiers, as shown on the homepage and in `core/pricing.ts` of the platform):**
-**Essentials $700 build + $70/mo · Growth $900 build + $150/mo · Elite $1,200 build + $400/mo**, plus an
-optional **AI Video add-on $200/mo**. The old **$3,000 Founding Member + $100/mo** model and the
-"$250 / $500 / $1,500 add-ons" wording are **retired** — if you see either, it's stale. The platform's
-former in-code prices ($197/$347/$497) were wrong and were aligned on 2026-08-16.
-
-**Stripe (pending):** Carlos is creating **new Stripe Payment Links for the $700 / $70 prices**. Until
-those exist and are wired in, keep the funnel honest as book-a-call. When the links are ready, wire them
-into `checkout.html` (and anywhere a "pay" CTA belongs) — do not reintroduce "pay" language before then.
+**Pricing (three packages — homepage `#pricing`, `checkout.html`, `core/pricing.ts` in the platform):**
+**Essentials $129 · Growth $229 · Elite $499 a month for 12 payments, no setup fee.** After 12 payments the
+client owns it, or pays **$70 / $150 / $225** a month (the Care plan) and Velonyx keeps running it. Optional
+**AI Video add-on $200/mo**. Full detail: `docs/PRICING-2026-08.md`. Retired, stale if seen: "$700 build +
+$70/mo", "$1,200 build + $400/mo", Elite "$350", "$3,000 Founding Member", "$197/$347/$497", "first two
+clients / 2 seats".
 
 ---
 
@@ -99,7 +129,7 @@ into `checkout.html` (and anywhere a "pay" CTA belongs) — do not reintroduce "
 | Hosting | GitHub Pages | Auto-deploy on push to `main` via `.github/workflows/deploy.yml` (~20–30s) |
 | Domain | `velonyxsystems.com` (apex) | CNAME at root; DNS at Namecheap |
 | Booking | Calendly inline | `book.html` |
-| Payments | Stripe Payment Links | **None live right now** (see Funnel & pricing) |
+| Payments | Stripe Payment Links | Live on `checkout.html` (table in `docs/PRICING-2026-08.md` §6). Carlos edits Stripe by hand |
 | Analytics | GA4 (`G-F838ZEJ22J`) + Meta Pixel (`1486954096175579`) | Gated by CCPA cookie consent (`assets/cookie-consent.js`) |
 | Marketing banner | `assets/urgency-banner.js` | Thin fixed top banner. Space is reserved pre-paint (`body.vx-banner-active` + `#vx-banner-reserve` styles) to avoid CLS |
 
@@ -206,8 +236,8 @@ Cursor-Claude/                        ← velonyx-portfolio repo
 ## Pointers for future sessions
 
 1. `git pull` first (the local clone drifts behind `origin/main`).
-2. The funnel is **book-a-call** until Stripe links exist — never reintroduce "Pay now / Go to checkout"
-   dead-ends.
+2. The flyers are the source of truth for prices and wording (see "The printed flyers are the source
+   of truth"). Never change Stripe yourself; give Carlos click-by-click steps instead.
 3. **Edit the root files** (`index.html`, etc.) — there's no mirror folder.
 4. Follow established perf patterns: WebP-first with `<picture>` fallback, the preload+onload+noscript
    font pattern, defer JS where possible.

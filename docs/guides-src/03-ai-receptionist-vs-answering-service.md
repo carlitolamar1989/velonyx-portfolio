@@ -45,7 +45,7 @@ Human answering services bill for human time, which is fair. People cost money. 
 
 Do the arithmetic on one ordinary call. A friendly four-minute conversation at those per-minute rates uses about $14 to $20 of plan time. That is not a criticism, just the shape of the pricing: your bill rises with your call volume, so a busy month for the business is an expensive month for the phone.
 
-AI receptionists flip that. Plans are flat, in a market band of roughly $79 to $499 per month. As of August 2026, per vendor pricing pages, Goodcall charges $79 to $249 per agent with unlimited minutes, and Smith.ai's own AI receptionist plans run $0 to $500 per month by call volume. Velonyx runs $129 to $499 per month depending on channels (web chat only, up through AI voice calls), with no setup fee and the build financed into the first 12 payments; the details are on [the financing page](/financing.html) and the full tiers on [the pricing section](/#pricing). After month 12 the price drops to $70 to $350, because at that point you own the entire system: code, phone number, database, everything. No answering service, and no other AI vendor, transfers ownership that way. How it works is on [the ownership page](/ownership.html).
+AI receptionists flip that. Plans are flat, in a market band of roughly $79 to $499 per month. As of August 2026, per vendor pricing pages, Goodcall charges $79 to $249 per agent with unlimited minutes, and Smith.ai's own AI receptionist plans run $0 to $500 per month by call volume. Velonyx runs $129 to $499 per month depending on channels (web chat only, up through AI voice calls), with no setup fee and the build financed into the first 12 payments; the details are on [the financing page](/financing.html) and the full tiers on [the pricing section](/#pricing). After month 12 the price drops to $70 to $225, because at that point you own the entire system: code, phone number, database, everything. No answering service, and no other AI vendor, transfers ownership that way. How it works is on [the ownership page](/ownership.html).
 
 One honest caveat: at the very bottom of the market, metered AI plans exist too (Dialzara from $29, Rosie from $49, as of August 2026 per vendor pricing pages). If you truly get a handful of calls a month, cheap and metered can beat flat and capable. More on that in the FAQ.
 
@@ -75,7 +75,7 @@ An honest comparison includes this section.
 
 One more honest note: you might not need either. If you get a few calls a week and reliably return them the same day, voicemail plus discipline costs nothing.
 
-You also do not have to choose in absolutes. A sensible middle exists: AI as the first line, human takeover when it matters. The AI answers instantly, books the routine majority, and flags the calls that need a person. Velonyx builds this in as a Take-Over button in the owner's phone portal: watch a conversation live, tap, and now you are the one talking. Other setups pair an AI front line with an answering service used only for escalations, which shrinks the per-minute human bill to the calls that genuinely need a human.
+You also do not have to choose in absolutes. A sensible middle exists: AI as the first line, human takeover when it matters. The AI answers instantly, books the routine majority, and flags the calls that need a person. Velonyx builds this into the owner's portable web app: watch a conversation live, take over the conversation, then pass it back to AI when you are done. Other setups pair an AI front line with an answering service used only for escalations, which shrinks the per-minute human bill to the calls that genuinely need a human.
 
 ## Will callers know it's an AI?
 
@@ -97,7 +97,7 @@ Judge it with your own ears rather than anyone's marketing. Call the [playground
 
 ### What happens when the AI can't handle a call?
 
-A good AI receptionist fails gracefully instead of bluffing. Depending on setup, it takes a detailed message and texts it to you immediately, offers a callback, or hands the call to a human. With Velonyx, you can watch any conversation in your portal and tap Take-Over to step in live.
+A good AI receptionist fails gracefully instead of bluffing. Depending on setup, it takes a detailed message and texts it to you immediately, offers a callback, or hands the call to a human. With Velonyx, you can watch any conversation in your portable web app, take over the conversation, then pass it back to AI.
 
 Whichever vendor you evaluate, ask to see the failure path, not just the happy path. The demo where everything goes right tells you the least.
 
